@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-11-30 米国株式ストラテジーノート</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#A8672E">
+</head>
+<body>
+<script>
+(function(){
+  try {
+    if (localStorage.getItem('mr_authed') !== '1') {
+      location.replace('../index.html');
+    }
+  } catch (e) {
+    location.replace('../index.html');
+  }
+})();
+</script>
+<header class="masthead">
+  <div class="eyebrow"><a href="../index.html">&larr; 一覧に戻る</a><a href="2026-11-30.html">統合レポートを見る</a><span>2026-11-30</span></div>
+  <h1 class="title">2026-11-30 米国株式ストラテジーノート</h1>
+  <div class="range"></div>
+</header>
+<div class="agentrow"><div class="label">個別ノート（各担当AI）</div><div class="track">
+    <a href="2026-11-30-fx.html">為替</a>
+    <a href="2026-11-30-commodities.html">コモディティ</a>
+    <a href="2026-11-30-jgb.html">円債</a>
+    <a href="2026-11-30-ust.html">米国債</a>
+    <a href="2026-11-30-intl-bonds.html">外債</a>
+    <a href="2026-11-30-jp-equity.html">日本株式</a>
+    <span class="current">米国株式</span>
+    <a href="2026-11-30-politics.html">政治・地政学</a>
+    <a href="2026-11-30-economist.html">マクロ経済</a>
+    </div></div>
+<nav class="jump" aria-label="セクション">
+  <div class="track">
+    <a href="#sec-1">データ取得の制約について（冒頭まとめ）</a>
+    <a href="#sec-2">サマリー</a>
+    <a href="#sec-3">値動きの時系列解説</a>
+    <a href="#sec-4">主要指数</a>
+    <a href="#sec-5">セクター・値がさ株動向</a>
+    <a href="#sec-6">フロー・需給・ポジション動向</a>
+    <a href="#sec-7">推奨トレード</a>
+    <a href="#calendar">翌営業日以降の注目イベント・材料</a>
+  </div>
+</nav>
+<div class="wrap">
+<article>
+<section id="sec-1">
+<h2>データ取得の制約について（冒頭まとめ）</h2>
+<p>本稿作成時点のWebSearchでは、11/20（金）～対象営業日11/30（月）までのS&amp;P500・ナスダック総合・NYダウの確定終値、VIXレベル、GICS11セクター別の日次騰落率を、15回以上・複数の切り口（指数名＋日付、AP"How major US stock indexes fared"シリーズ、statmuse、tradingeconomics、sector ETF名等）で検索しても特定できなかった。本リポジトリ内の11/24～27付の過去ノートで報告されていた同じギャップが、対象営業日11/30時点でも解消していない。複数ソースで相互確認できる直近の確定アンカーは依然<strong>11/19（木）終値</strong>：S&amp;P500 7,175.83（前日比-2.0%）、ダウ49,097.06（-2.2%）、ナスダック総合23,879.20（-2.3%）、VIX28.94（+17.83%、S&amp;P500は6営業日続落＝2024年以来最長）である。一方、11/23～27のNVIDIA関連ヘッドライン（取締役会によるフアン前CEO復帰決定、独立調査継続、Culper Researchの中国売上疑惑）は本リポジトリ内の11/27付ノートで既に確認済みであり、本稿ではその続報と、新たに確認できた12/1議会ブリーフィングの確定情報、FOMC利上げ観測の持続を中心に追記する。検索では2026年のCME先物システム障害や11/28の台湾統一地方選挙、11/29のOPEC+会合結果、11/30の植田日銀総裁講演の結果も特定できず、いずれも未確認とした（一部検索結果は2025年の同種イベントと混同されやすい点に留意し、本稿では年次を確認できたもののみ採用した）。社内端末（Bloomberg/Reuters）での11/20～30の実勢確認を強く推奨する。</p>
+</section>
+<section id="sec-2">
+<h2>サマリー</h2>
+<ul>
+<li>対象営業日11/30（月）は感謝祭・ブラックフライデー連休明け最初のフルセッションで、Cyber Monday（ネット通販のセール日）にも当たるが、指数終値・VIXレベルは検索では特定できず未確認。</li>
+<li>直近の確定アンカーは11/19終値（S&amp;P500 7,175.83・-2.0%、ダウ49,097.06・-2.2%、ナスダック総合23,879.20・-2.3%、VIX28.94・+17.83%、S&amp;P500は6営業日続落で2024年以来最長）のまま。11/20～11/30の確定終値・VIXレベルは依然特定できず、感謝祭週のNVIDIA復帰報道を受けたリリーフラリーの規模・その後の持続性は未確認。</li>
+<li>今月最大のストーリーは継続してNVIDIAのガバナンス・リーダーシップ問題。取締役会は11/17決算説明会での「フアン前CEOを復帰させない」との明言をわずか6日後の11/23に全会一致で覆し、フアン氏をCEOに復帰させた。復帰公表文は「米国政府上層部からの助言」を理由とし、Semafor発（複数媒体が伝聞引用、未確認）によればトランプ大統領自身がNvidia取締役会に働きかけたとされる。独立調査（Wachtell主導）は復帰後も継続中。</li>
+<li>新たに確認できた点として、Axios（11/17付）・Fortune（11/17付）の報道により、フアン氏が下院外交委員会（House Foreign Affairs Committee）を含む複数の委員長からの召喚要求を受け入れ、<strong>12/1（火）に非公開ブリーフィングで議会に対応することに合意した</strong>ことが確認できた。本リポジトリ内の11/27付ノートが示していた12/1非公開ブリーフィング・12/3上院公開証言のスケジュール自体に大きな変更は確認できなかったが、12/3の実施詳細は本稿でも裏取りできておらず未確認のまま。</li>
+<li>マクロ面では、10/28FOMC（3.75～4.00%で金利維持、Cook理事・Hammack総裁が+25bp利上げを主張して反対）以降、12/8-9FOMC（Warsh議長）での利上げ観測はCME FedWatchベースで概ね80～88%台で推移してきたとみられ（investinglive・Webull/Benzinga等の報道、確度中）、Warsh議長の11月中の発言後も市場の利上げ確率は大きく変化していないとの報道がある（investinglive、確度中）。この観測が年末にかけての株式バリュエーション（特にグロース・ハイテク）への逆風として続いている可能性が高い。</li>
+<li>台湾11/28統一地方選挙、OPEC+11/29会合、植田日銀総裁11/30講演の結果はいずれも検索で特定できず未確認。これらは地政学・エネルギー・グローバルなリスクセンチメントを通じて米国株に間接的に影響しうる材料として注目材料欄に記載する。</li>
+</ul>
+</section>
+<section id="sec-3">
+<h2>値動きの時系列解説</h2>
+<p>（直近の確定終値アンカーは11/19。11/20以降は見出し情報・断片的な個別株データのみで、指数レベルの確定値は「未確認」であることを明記した上で記述する）</p>
+<ul>
+<li><strong>11/17（火、NVIDIA決算発表日）</strong>：S&amp;P500 7,340.53（-1.0%）、ダウ50,759.42（-1.6%）、ナスダック総合24,328.38（-0.7%）。NVDAは通常取引を$155.46（-0.4%）で引け、引け後に好決算（売上高1,158億ドル・+103%YoY）を発表。決算説明会で取締役会長ハーヴェイ・ジョーンズ氏が「フアン前CEOを復帰させる意向はない」と明言。同日、Axios・Fortuneの報道によれば、フアン氏は下院の複数委員長からの召喚要求を受け入れ議会対応に合意（12/1非公開ブリーフィングの日程が確認できる）。</li>
+<li><strong>11/18（水、FOMC議事録公表）</strong>：S&amp;P500 7,323.63（-0.2%、5営業日続落）、ダウ50,198.17（-1.1%）、ナスダック総合24,429.88（+0.4%）。NVDAは好決算にもかかわらず$150.96（-2.89%）に失速。FOMC議事録は「ほぼ全員が追加利上げの必要性を認識」とのタカ派内容。</li>
+<li><strong>11/19（木）</strong>：S&amp;P500 7,175.83（-2.0%、-147.80pt）で6営業日続落（2024年以来最長）、構成銘柄の9割超が下落。ダウ49,097.06（-2.2%）、ナスダック総合23,879.20（-2.3%）。VIX28.94（+17.83%）。AI関連企業の収益性・投資支出・債務膨張への懸念が主因と報じられた。</li>
+<li><strong>11/20（金）～11/22（日）</strong>：米国側確定終値未確認。本リポジトリ内の為替・統合ノートによれば、11/19の米国株急落を受け世界的なリスクオフが週末にかけて継続していたことが示唆される（確度中）。</li>
+<li><strong>11/23（月）＝最大のヘッドライン＝NVIDIA取締役会がフアン前CEO復帰を全会一致で決定</strong>：Nvidiaは11/17の「復帰させない」との明言を覆し、フアン氏を即時CEOに復帰させる決定を発表（TechCrunch・CNBC・NBC News・Forbes・Calcalistech等で確認）。公表文は「米国政府上層部からの助言」を理由に挙げた。NVDA株はStockTitan経由の記事で+31.48%（単独ソース、確度中）との記載が確認できる。指数レベルの終値は未確認。</li>
+<li><strong>11/24（火）</strong>：Forbes・CNBCが取締役会の方針転換に対するガバナンス上の疑問、独立調査（Wachtell主導）の継続を報道。指数レベルの終値・セクター別騰落率は未確認。</li>
+<li><strong>11/25（水、PCE・GDP改定値・ベージュブック発表予定日）</strong>：各経済指標の結果は検索では特定できず未確認のまま。NVDA株は$149.30（-3.91%）に下落（単独ソース、確度中）。</li>
+<li><strong>11/26（木）</strong>：感謝祭のためNYSE・Nasdaq休場。値動きなし。</li>
+<li><strong>11/27（金）＝ブラックフライデー短縮取引</strong>：NYSE・Nasdaqは米東部13:00早期引け。NVDA株は$150.49（+0.80%）で引け（単独ソース、確度中）。SiliconANGLEが同日付で、Culper Researchによる「NVIDIAのFY2026コンピュート収益の20%超が東南アジア経由の中間業者を通じて中国に実質的に流れている」との推計を報じ、同社開示の中国売上比率（約7%）との不一致を指摘。指数レベルの終値・VIXレベルは未確認。</li>
+<li><strong>11/28（土）台湾統一地方選挙</strong>：結果は検索では特定できず未確認。</li>
+<li><strong>11/29（日）OPEC+フル閣僚級会合</strong>：結果は検索では特定できず未確認。</li>
+<li><strong>11/30（月、対象営業日）＝感謝祭連休明け最初のフルセッション、Cyber Monday、植田日銀総裁講演予定日</strong>：指数終値・VIXレベル・NVDA個別株の動き・植田総裁講演の内容・市場反応はいずれも検索では特定できず未確認。</li>
+</ul>
+</section>
+<section id="sec-4">
+<h2>主要指数</h2>
+<p>（直近の確定終値アンカーは11/19。11/20〜対象営業日11/30の終値・VIXレベルは検索では特定できず「未確認」）</p>
+<ul>
+<li><strong>S&amp;P500</strong> 終値未確認（2026-11-30）— 直近確定値は11/19の7,175.83（前日比-2.0%）、6営業日続落（2024年以来最長）。NVIDIA復帰報道を受けた11/23以降のリリーフラリーの規模・その持続性は未確認。</li>
+<li><strong>ナスダック総合</strong> 終値未確認（2026-11-30）— 直近確定値は11/19の23,879.20（前日比-2.3%）。NVDA個別の値動き（11/23+31.48%→11/25-3.91%→11/27+0.80%、いずれも単独ソース・確度中）から、月末にかけても荒い値動きが続いていた可能性があるが指数終値は未確認。</li>
+<li><strong>NYダウ</strong> 終値未確認（2026-11-30）— 直近確定値は11/19の49,097.06（前日比-2.2%）。</li>
+<li><strong>VIX</strong> 終値未確認（2026-11-30）— 直近確定値は11/19の28.94（前日比+17.83%）。NVIDIA復帰によるヘッドラインリスクの一部解消を踏まえると、ピーク時よりは幾分沈静化した可能性があるが推定にとどまる。感謝祭連休明け・月末のリバランスが絡む週初は、薄商いの反動でVIXが振れやすい点にも留意。</li>
+</ul>
+</section>
+<section id="sec-5">
+<h2>セクター・値がさ株動向</h2>
+<p>GICS11セクターETFの11/20〜11/30分の確定日次騰落率は検索では取得できず、本セクションはNVIDIA個別株の動きと既報の定性情報を中心とした評価にとどまる。</p>
+<ul>
+<li><strong>情報技術／半導体（XLK・SOXX相当）</strong> NVIDIA個別のヘッドラインで大きく振れた月末（推定）— NVDA株は11/23復帰決定で+31.48%（単独ソース、確度中）と急騰した後、11/25に-3.91%・$149.30へ失速、11/27は+0.80%・$150.49で引けており、セクター全体もNVIDIA一社のガバナンス・ヘッドラインに強く引っ張られた可能性が高い。12/1の議会非公開ブリーフィングを控え、新たな不利な事実が出れば再度セクター全体のボラティリティが高まるリスクがある。AMD・Broadcom等の周辺半導体株の騰落は本稿では確認できず未確認。</li>
+<li><strong>一般消費財（XLY）・通信サービス（XLC）</strong> 本日はCyber Monday、直近はブラックフライデー商戦の初期にあたり、NRF予想（10/15発表、+4.2%・総額約1.013兆ドル）通りの売上動向が確認されれば消費関連株（XLY）のセンチメントを支える可能性があるが、実際の売上データは本稿作成時点で未確認。</li>
+<li><strong>金融（XLF）等ディフェンシブ・バリュー</strong> 本リポジトリ内の11/26付ノートで指摘した「ハイテクから金融・ディフェンシブへのローテーション」の構図が月末にかけても継続していたかは検索では裏取りできず未確認。</li>
+<li><strong>その他セクター（XLE・XLV・XLP・XLI・XLU・XLB・XLRE）</strong> 個別の騰落率は未確認。11/19時点では構成銘柄の9割超が下落する全面安だったことを踏まえると、月末にかけてもディフェンシブへの逃避・金融株の金利観測への反応等が生じていた可能性があるが、裏取りできる数値情報源には到達できなかった。</li>
+</ul>
+<p>総括として、11月は月を通じてNVIDIA一社のガバナンス・リーダーシップ問題（CEO辞任→復帰→ガバナンス疑義の再燃）が市場全体のセンチメントを左右し続けた月だったとみられ、セクター・指数レベルの定量データが不足する中でも、この構図が対象営業日11/30にも継続していた可能性が高いと評価する。12/1の議会対応が次の転換点になる。</p>
+</section>
+<section id="sec-6">
+<h2>フロー・需給・ポジション動向</h2>
+<ul>
+<li>本リポジトリ内の11/24〜27付ノートで指摘した「NVIDIA CEO去就問題のバイナリー的ヘッドラインリスク」は、11/23の復帰決定によって当該ヘッドラインリスクの大枠は一時的に解消したとみられるが、独立調査（Wachtell主導）の継続、12/1の議会非公開ブリーフィング、Culper Researchが指摘する中国売上比率の不一致疑惑など、新たなヘッドラインリスクの芽は複数残っている。</li>
+<li>NVDA株の11/23（+31.48%、単独ソース確度中）→11/25（-3.91%）→11/27（+0.80%）という往復は、ガバナンス・ヘッドラインに対する市場の反応が非常に大きく、方向感が一貫していないことを示しており、オプション市場では個別株インプライドボラティリティが高水準で推移している可能性が高い（推定）。</li>
+<li>FOMC利上げ観測（12/8-9会合に向け、CME FedWatchベースで概ね80〜88%台、investinglive・Webull/Benzinga等の報道、確度中）が持続していることは、グロース・ハイテク株のバリュエーションに対する逆風として、月末にかけても株式市場全体のリスク選好を抑制していた可能性が高い。</li>
+<li>VIX・指数レベルのフローデータ（CFTC建玉、ETFフロー等）は本稿作成時点で確認できず未確認。感謝祭連休明け・月末リバランスが重なる週初は、例年ヘッドラインに対する値動きが増幅されやすい点に留意。</li>
+<li>本リポジトリ内の同日付FX・エコノミストノートで、米10月PCE・GDP改定値・ベージュブックの結果、植田日銀総裁講演の内容が確認できていれば、本稿の記述と整合させて参照することを推奨する（本稿作成時点では未確認）。</li>
+</ul>
+</section>
+<section id="sec-7">
+<h2>推奨トレード</h2>
+<h3>トレード1：NVIDIA個別株、12/1議会対応を挟んだアイアンコンドル（レンジ取り、イベント前の短期)</h3>
+<ul>
+<li>根拠：(1) 11/12の辞任から11/23の復帰まで続いたバイナリー的なCEO去就リスクは、取締役会の全会一致での復帰決定により大枠では解消した。一方で、(2) 12/1の下院非公開ブリーフィングという明確なイベントリスクが直近に控えており、独立調査の継続・Culper Researchが指摘する中国売上比率を巡る疑惑など、新事実が出れば再度大きく動く可能性がある。このため、方向を取らずイベント前後のレンジ内での収益を狙うアイアンコンドルを、12/1を跨ぐ形ではなく12/1直前に期限が来る短い期間に限定して構築するのが妥当。</li>
+<li>エントリー目安：社内端末で直近の実勢とインプライドボラティリティを確認した上で、12/1より前（11/30〜12/1早朝）に期限が来るウィークリーオプションで、NVDAの直近高値（$155〜160程度を想定、要実勢確認）と直近安値（$145〜150程度を想定、要実勢確認）の外側にアイアンコンドルを構築。</li>
+<li>利確目安：プレミアムの50〜70%を回収した時点で早期クローズ。</li>
+<li>損切り目安：いずれかのレッグが現物比±8%以上動いた場合、または12/1以前に新たなガバナンス関連のヘッドライン（独立調査の結論公表等）が出た場合は即時縮小。</li>
+<li>ホライズン：数日（12/1の下院非公開ブリーフィング直前まで）。</li>
+<li>リスク：(1) 12/1ブリーフィングの内容が事前に一部漏れることで想定より早く相場が動くリスク。(2) Culper Researchの中国売上比率疑惑が公的な調査・規制対応に発展し、新たな急変動が生じるリスク。(3) 12月FOMC（12/8-9）に向けたマクロ環境の変化（利上げ観測の一段の強まり等）が個別株のボラティリティにも波及するリスク。</li>
+</ul>
+<h3>トレード2：S&amp;P500先物（ES）、12月FOMC利上げ観測を見据えたヘッジ付き戦術的ショート</h3>
+<ul>
+<li>根拠：(1) 直近の確定アンカーである11/19終値時点でS&amp;P500は6営業日続落（2024年以来最長）、10/6の過去最高値から約8%程度下回る水準にあった（前週ノートの7,818.93高値を基準とした推定）。(2) 10/28FOMCでの10対2の分かれた票決、FOMC議事録のタカ派内容、12/8-9FOMCに向けた利上げ観測（CME FedWatchベースで概ね80〜88%台、確度中）が持続していることは、年末にかけての株式バリュエーション、特に高PERのグロース・ハイテク株に対する構造的な逆風となる。(3) NVIDIAの復帰決定による一時的なリリーフラリーが生じたとみられるが、ガバナンス懸念・議会リスクが解消していないため、戻り局面でのヘッジ・戦術的ショートが有効と判断。ただし11/20〜30の指数実勢が確認できていないため、ポジションサイズは小さく保つべき。</li>
+<li>エントリー目安：社内端末でES（S&amp;P500先物）の直近の実勢を確認した上で、11/19以降のリバウンドで直近高値圏（10/6高値からの戻り50%戻し程度を想定、要実勢確認）まで戻した場面で小口ショート。</li>
+<li>利確目安：11/19安値圏（7,175ポイント近辺）を再び試す、または明確に下抜ける水準。</li>
+<li>損切り目安：12/4雇用統計が弱く利上げ観測が後退する、または12/1議会ブリーフィングでNVIDIA関連の新たな不利な事実が出ず株式市場全体がリスクオン方向に転じ、直近高値を明確に上抜ける場合。</li>
+<li>ホライズン：1〜2週間（12/8-9FOMC結果判明まで）。</li>
+<li>リスク：(1) 12月FOMCで市場予想に反し利上げ見送り・ハト派傾斜となった場合の急反発リスク。(2) 本稿で確認できなかった11/20〜30の実際の指数値動きが、想定と異なる方向（既に大きく戻している等）だった場合のポジション調整リスク。(3) 感謝祭連休明け・月末リバランスに伴う薄商いでの一方的な値動きリスク。</li>
+</ul>
+</section>
+<section id="calendar">
+<h2>翌営業日以降の注目イベント・材料</h2>
+<ul>
+<li><strong>2026-12-01（火）米国</strong> フアン氏の下院複数委員長（House Foreign Affairs Committee含む）向け非公開ブリーフィング〔重要度：高〕— Axios・Fortune（いずれも11/17付）で合意が確認済み。11/23の復帰決定後初の議会対応で、新事実の有無がNVDA株・AI関連セクター全体のセンチメントを左右する可能性。</li>
+<li><strong>2026-12-02〜03（水・木）米国</strong> フアン氏の上院での追加対応（公開証言の可能性）〔重要度：高、日程の詳細は未確認〕— 本リポジトリ内の11/27付ノートでは上院銀行委員会公開証言が12/3予定とされていたが、本稿では実施日・形式の最終確認は取れていない。</li>
+<li><strong>2026-12-04（金）米国</strong> 11月分雇用統計〔重要度：高〕— 12月FOMC直前の最後の主要労働市場データ。</li>
+<li><strong>2026-12-08〜09（火・水）米国</strong> FOMC会合・Warsh議長の記者会見〔重要度：最高〕— 10/28会合では10対2の分かれた票決で金利維持。CME FedWatchベースの利上げ観測は概ね80〜88%台で推移してきたとみられる（報道ベース、確度中）。10月PCE・GDP改定値・ベージュブックの確定結果（11/25発表予定だったが本稿作成時点で未確認）が、この最終判断を左右する最後の主要材料として持ち越されている。</li>
+<li><strong>継続フォロー</strong>：NVIDIA取締役会の独立調査（Wachtell主導）の結論公表時期〔重要度：高〕— 復帰決定後も調査自体は継続中とされ、結論次第でCEO去就問題が再燃するリスクがある。</li>
+<li><strong>継続フォロー</strong>：Culper Researchが指摘したNVIDIAの中国売上比率を巡る疑惑への議会・当局の対応〔重要度：中〜高〕— SiliconANGLE（11/27付）の報道内容が今後の議会証言・規制対応にどう影響するか注視。</li>
+<li><strong>継続フォロー</strong>：台湾11/28統一地方選挙の結果、OPEC+11/29会合の結果、植田日銀総裁11/30講演の内容〔重要度：中〜高、いずれも本稿では未確認〕— 地政学・エネルギー・グローバルなリスクセンチメントを通じて米国株（特に半導体サプライチェーン関連銘柄・エネルギーセクター）に間接的に影響しうる。</li>
+</ul>
+</section>
+<section id="sources"><h2>情報源</h2><details class="src-details"><summary>すべて表示</summary><div class="src-body"><p>- [How major US stock indexes fared Tuesday 11/17/2026 - La Nación](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-11172026-nid17112026/)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [How major US stock indexes fared Wednesday 11/18/2026 - La Nación](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-11182026-nid18112026/)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [www.nbcnewyork.com - Wall Street's longest losing streak since 2024](https://www.nbcnewyork.com/news/national-international/wall-street-longest-losing-streak-since-2024/6574493/)（WebSearch経由、取得日時：2026-11-30 JST、既報。S&amp;P500 7,175.83・-2.0%、ダウ49,097.06・-2.2%、ナスダック23,879.20・-2.3%、6営業日続落の確認）</p><p>- [Nvidia board says it has no plans to reinstate Jensen Huang as CEO - SCMP](https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [Jensen Huang is back: Nvidia reverses decision after rejecting his return just days ago - Calcalistech](https://www.calcalistech.com/ctechnews/article/aga68zszf)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [Jensen Huang reinstated as Nvidia CEO after Trump pushes board - NBC News](https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864)（WebSearch経由、取得日時：2026-11-30 JST、既報。トランプ大統領の関与報道（Semafor発、伝聞・未確認）を含む）</p><p>- [Nvidia brought Jensen Huang back. But the investigations aren't over - CNBC](https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [Nvidia Board's Stunning Reversal Raises Questions On Governance - Forbes](https://www.forbes.com/sites/sanjitsinghdang/2026/11/24/nvidia-boards-stunning-reversal-raises-questions-on-governance/)（WebSearch経由、取得日時：2026-11-30 JST、既報）</p><p>- [Jensen Huang returns, but controversies keep growing around Nvidia - SiliconANGLE](https://siliconangle.com/2026/11/27/jensen-huang-returns-but-controversies-keep-growing-around-nvidia/)（WebSearch経由、取得日時：2026-11-30 JST、既報。Culper Researchの中国売上比率推計の確認、確度中）</p><p>- [Jensen Huang agrees to face Congress over Nvidia scandal - Axios](https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates)（WebSearch経由、取得日時：2026-11-30 JST。12/1非公開ブリーフィングへの合意の確認）</p><p>- [Jensen Huang, Nvidia House Committee return CEO testimony - Fortune](https://fortune.com/2026/11/17/jensen-huang-nvidia-house-committee-return-ceo-testimony/)（WebSearch経由、取得日時：2026-11-30 JST。12/1非公開ブリーフィングの日程確認）</p><p>- [Much ado about nothing? Fed chair Warsh talks up a storm but December rate hike bets barely budge - investinglive](https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/)（WebSearch経由、取得日時：2026-11-30 JST。12月FOMC利上げ観測が大きく変化していないことの確認、確度中）</p><p>- [Fed's Warsh Falls Short of Calling a December Hike: The Market Is Doing It for Him - Webull/Benzinga](https://www.webull.com/news/15827591561765888)（WebSearch経由、取得日時：2026-11-30 JST。CME FedWatchベースの利上げ確率の参考値、確度中）</p><p>- NVDA株価（11/23 +31.48%、11/25 $149.30・-3.91%、11/27 $150.49・+0.80%）：WebSearch経由でStockTitan・Google Finance記事のスニペットから確認、取得日時：2026-11-27 JST（既報）、単独ソースのため確度中</p><p>- [NRF forecasts 2026 holiday sales growth as consumers remain resilient - NRF](https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient)（既報、取得日時：2026-11-26 JST）</p><p>- 本リポジトリ内個別ノート：`daily/agents/2026-11-27-us-equity.md`・`daily/agents/2026-11-26-us-equity.md`（直近の確定アンカー・NVIDIA saga・継続性確認のため参照）、本稿作成時点で入手可能であれば `daily/agents/2026-11-30-fx.md`・`daily/agents/2026-11-30-economist.md`（植田総裁講演・PCE等経済指標の確認のため参照推奨）</p><p>※11/20〜対象営業日11/30の米国株式指数終値・VIX・GICS11セクター別騰落率は、15回以上の複数回のWebSearchでも検索インデックスに未反映で確認できず、未確認のまま記載した。NVIDIA個別株の価格情報も複数時点で単独ソースに基づくため確度中として扱っている。社内端末（Bloomberg/Reuters）での確認を強く推奨する。</p></div></details></section>
+</article>
+</div>
+<footer class="foot">
+金融市場リサーチ — 自動生成レポート
+<div class="legal"><p>本サイトの情報は情報提供のみを目的としており、特定の金融商品の売買を勧誘するものではありません。内容は執筆時点の情報に基づく分析・見解であり、正確性・完全性を保証するものではなく、将来の市場動向を保証するものでもありません。記載内容にはAIによる自動生成部分を含みます。実際の投資判断は、利用者ご自身の責任において行ってください。本サイトの情報の利用により生じたいかなる損害についても、作成者は責任を負いません。本サイトは限定した関係者内での共有を目的としており、URL・合言葉の第三者への転送はご遠慮ください。</p></div>
+</footer>
+<script src="../assets/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d82a3b033cff49d793a11433e0fb0c46"}'></script>
+</body>
+</html>
