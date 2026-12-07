@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-12-07 米国債ストラテジーノート</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#A8672E">
+</head>
+<body>
+<script>
+(function(){
+  try {
+    if (localStorage.getItem('mr_authed') !== '1') {
+      location.replace('../index.html');
+    }
+  } catch (e) {
+    location.replace('../index.html');
+  }
+})();
+</script>
+<header class="masthead">
+  <div class="eyebrow"><a href="../index.html">&larr; 一覧に戻る</a><a href="2026-12-07.html">統合レポートを見る</a><span>2026-12-07</span></div>
+  <h1 class="title">2026-12-07 米国債ストラテジーノート</h1>
+  <div class="range"></div>
+</header>
+<div class="agentrow"><div class="label">個別ノート（各担当AI）</div><div class="track">
+    <a href="2026-12-07-fx.html">為替</a>
+    <a href="2026-12-07-commodities.html">コモディティ</a>
+    <a href="2026-12-07-jgb.html">円債</a>
+    <span class="current">米国債</span>
+    <a href="2026-12-07-intl-bonds.html">外債</a>
+    <a href="2026-12-07-jp-equity.html">日本株式</a>
+    <a href="2026-12-07-us-equity.html">米国株式</a>
+    <a href="2026-12-07-politics.html">政治・地政学</a>
+    <a href="2026-12-07-economist.html">マクロ経済</a>
+    </div></div>
+<nav class="jump" aria-label="セクション">
+  <div class="track">
+    <a href="#sec-1">データ取得制約について（冒頭一括注記）</a>
+    <a href="#sec-2">サマリー</a>
+    <a href="#sec-3">値動きの時系列解説</a>
+    <a href="#sec-4">イールドカーブ</a>
+    <a href="#sec-5">FRB動向・入札結果</a>
+    <a href="#sec-6">フロー・需給・ポジション動向</a>
+    <a href="#sec-7">推奨トレード</a>
+    <a href="#calendar">翌営業日以降の注目イベント・材料</a>
+  </div>
+</nav>
+<div class="wrap">
+<article>
+<section id="sec-1">
+<h2>データ取得制約について（冒頭一括注記）</h2>
+<p>本稿作成時点でも米財務省（home.treasury.gov／treasurydirect.gov）・FRB（federalreserve.gov）・BLS（bls.gov）・CFTC（cftc.gov）公式サイトへの直接WebFetchはDNS解決エラーで終日失敗し、WebSearch経由の二次情報（Newsquawk、FXEmpire、Finimize、Morningstar/Dow Jones、TradingEconomics、247wallst、StoneX、PIMCO等）で代替した。対象営業日（12/7）は3年債入札当日（NY時間13:00ET、日本時間翌2:00頃）だが、本稿執筆時点ではこの日の確定引け値・入札結果は検索インデックスに未反映で取得できていない（当日実施のイベントのため、原理的に事後反映を待つ必要がある）。このため直近確認できた12/3〜12/4（前週末）の水準を直近アンカーとし、対象営業日の値動きは「推定」の枠組みで記述する。個々の数値には都度「推定」「未確認」を付すが、背景説明はここに一括してまとめる。</p>
+</section>
+<section id="sec-2">
+<h2>サマリー</h2>
+<ul>
+<li>前週末12/4（金）発表の11月雇用統計は非農業部門雇用者数-6,000人（予想+86,000〜90,000人）、失業率4.0%（10月4.1%から低下）という内容。9月分は+60,000人→+3,000人、10月分は+165,000人→+144,000人へ大幅下方修正され、3ヵ月平均は+47,000人と7月以来の低水準に悪化した。賃金上昇率は+0.2%m/mと鈍化。</li>
+<li>弱い雇用データにもかかわらず、CME FedWatch基準の12/9FOMC利上げ確率は発表前94.1%から発表後も94.6〜97%程度とほとんど変化しなかったと報じられている（複数の二次情報、ソース間に幅あり）。FRB（ウォーシュ議長）がインフレ抑制を最優先する姿勢を崩していないことが背景とみられ、「弱い雇用統計でも利上げ観測が後退しない」非対称な市場構造が継続。</li>
+<li>さらに市場は12月利上げに続き、2027年1月FOMCでの追加利上げ確率を約66%（12/1時点）、1月末までに合計50bp以上の引き上げとなる確率を70.4%、2027年3月時点で政策金利が4.50-4.75%レンジとなる確率を47.3%（最有力シナリオ）とそれぞれ織り込んでいたと報じられている（247wallst、12/1付、単一ソース・未検証）。弱い雇用統計と連続利上げ観測の併存という、ファンダメンタルズとプライシングの緊張関係が本稿作成時点での最大の論点。</li>
+<li>対象営業日12/7（月）は、12/8-9FOMC開幕を翌日に控えたポジション調整日であり、かつ12月定例四半期リファンディングの3年債入札（$580億）が実施される日。FOMCブラックアウト期間（11/28開始、12/9発表後に解除）が継続中でFRB高官発言はない。</li>
+<li>カーブは2年・10年とも5%前後まで上昇した「ベア」地合いが続く中、12/4の雇用統計後は前の方（2年）が相対的にアウトパフォームする「ブル・スティープニング」的な値動きが一時的に観測されたが、終値ベースでの方向は情報源間で不一致があり確定しない（推定）。2s10sスプレッドは概ね+20bp前後の歴史的に平坦な水準を維持しているとみられる。</li>
+<li>12/8（火）はRBA政策決定（ホールド予想が多数）・FOMC初日、12/8（火）10年債再発行入札、12/9（水）FOMC結果発表・SEP・ウォーシュ議長会見、12/10（木）30年債再発行入札・11月CPIと、今週前半に主要イベントが集中する。</li>
+</ul>
+</section>
+<section id="sec-3">
+<h2>値動きの時系列解説</h2>
+<ul>
+<li><strong>前週末（12/4・金）NY時間</strong>：8:30ET発表の11月雇用統計が市場予想を大幅に下回る内容（NFP-6,000人、失業率4.0%、大幅下方修正）となったことを受け、米ドル指数は105.171から104.698へ下落、金は約3,637ドルから3,700ドル近辺へ急伸、10年利回りは発表直前の5.072%から発表後5.036%まで低下（FXEmpire、Finimize）。Newsquawkはこの動きを「カーブはブル・スティープ化、前の方（2年）主導で金利が低下、トレーダーは2027年の追加利上げ観測を後退させた」と報じた一方、別の情報源は2年金利の終値（settle）を前日比わずか-0.6bpの4.858%としており、イントラデイの大きな低下が引けにかけて相当戻された可能性がある（情報源間で不一致、推定）。CME FedWatchの12月利上げ確率は発表前94.1%から発表後も大きくは変わらず高止まりしたと報じられている。</li>
+<li><strong>東京時間（12/7午前〜午後）</strong>：週末を挟み、金曜NYの「弱い雇用統計でも利上げ観測後退せず」という非対称な反応を引き継いだ状態でのスタート。翌日のRBA政策決定・FOMC初日を控え、米金利先物（10年・2年）は方向感に乏しい様子見だったとみられる（推定、個別の値動きは未確認）。</li>
+<li><strong>欧州時間</strong>：同様に3年債入札（NY時間）・FOMC前のポジション調整が中心で、方向性に乏しい展開だったとみられる（未確認）。</li>
+<li><strong>NY時間（12/7）</strong>：当日最大のイベントは12月定例四半期リファンディングの3年債入札（$580億、入札結果はNY時間13:00ET＝日本時間翌2:00頃）。11月の2年債入札（最高落札利回り4.700%、direct bidder需要良好）・5年債入札（応札倍率2.37倍・テイル+0.3bpと底堅い）は相対的に良好だった一方、7年債入札（テイル+1bpに拡大）・2年FRN再発行（応札倍率2.87倍へ低下）はやや軟調だったという11月を通じた需給のまだら模様を踏まえ、本日の3年債入札が今週のFOMC前最後の需給確認材料となる。結果（最高落札利回り・応札倍率・テイル・indirect比率）は本稿執筆時点で未確認。FOMCブラックアウト期間中でFRB高官発言はない。</li>
+</ul>
+</section>
+<section id="sec-4">
+<h2>イールドカーブ</h2>
+<p>（対象営業日12/7の確定引け値・前日比は入札結果同様未確認のため、直近確認できた12/3〜12/4の参考レベルを基準に記載）</p>
+<ul>
+<li><strong>2年</strong> 4.80〜4.86%程度（推定）— 12/3引け値（推定）4.858%。11月雇用統計の弱い結果を受け一時4.81%近辺まで低下したとの報道もあるが、終値ベースでは-0.6bpとほぼ変わらずとの情報もあり不一致（情報源間の相違、推定）。12月FOMCでの利上げはほぼ確実視されており、前の方の金利低下余地は限定的との見方が優勢。</li>
+<li><strong>5年</strong> 4.90〜4.95%程度（推定）— 12/3引け値（推定）4.921%。</li>
+<li><strong>10年</strong> 5.03〜5.08%程度（推定）— 12/3引け値（推定）5.076%、12/4発表前5.066〜5.072%、雇用統計発表直後に5.036%まで低下（その後の引けにかけての戻りは未確認）。12/2時点で5%超えを継続との報道あり。</li>
+<li><strong>30年</strong> 5.40〜5.42%程度（推定）— 12/3〜12/4引け値（推定）5.40〜5.42%レンジ。財政悪化・発行増懸念を背景に高水準で推移。</li>
+</ul>
+<p><strong>カーブ形状</strong>：2s10sスプレッドは12/3時点（推定）で約+22bp（5.076%-4.858%）と、歴史的に平坦な水域を継続。12/4の雇用統計直後はイントラデイでブル・スティープニング（前の方主導の金利低下でスプレッド拡大方向）が観測されたと報じられたが、引けにかけての戻りも報じられており、終値ベースでの方向は確定しない（情報源不一致、推定）。構造的な背景は、(1) FRBが弱い労働市場データにもかかわらずインフレ抑制を優先し12月・1月の連続利上げ観測がほぼ崩れていないこと（前の方を下支え）、(2) 財政赤字拡大・発行増によるタームプレミアムが長期・超長期ゾーンの金利を下支えしていること、(3) 雇用統計の大幅下方修正（9月・10月合計-78,000人、3ヵ月平均47,000人は7月以来最低）が示す労働市場の実態的な軟化が、将来的な利上げ打ち止め・利下げ転換観測の種をまいていること、の綱引きが続いている状況と解釈される。</p>
+<p><strong>SOFRスワップカーブ・スワップスプレッド</strong>：対象営業日時点の確度の高いレベルは未確認。PIMCOのレポート（2026年半ば時点）は「UST利回りはスワップ対比で歴史的に見て異例に割安（スワップスプレッドが大幅にマイナス）」との見方を示しており、財政赤字拡大による発行増がこの状態の一因とされる。ING（2025年末〜2026年春の各時点レポート）では10年UST対SOFRスワップスプレッドが2025年末の-50bp近辺から2026年春に-30bp台へ縮小、年央以降は-40bp近辺で推移していたとされるが、いずれも数ヵ月前の見立てであり12月時点の確定レベルは未確認。方向感としては、財政赤字継続（発行増）がスプレッドのワイド化（マイナス方向への拡大）圧力、銀行のSLR規制緩和観測やレポ需給のタイト化がスプレッドのタイト化（ゼロ方向への縮小）圧力として綱引きを続けているとみられる（推定）。</p>
+</section>
+<section id="sec-5">
+<h2>FRB動向・入札結果</h2>
+<p><strong>FRB動向</strong>：FOMCは9/16-17会合で全会一致で25bp利上げ（3.50-3.75%→3.75-4.00%）、10/28会合は10-2で現状維持（クック理事・ハマック／クリーブランド連銀総裁が利上げ支持で反対）。多くの参加者が年内あと1回の利上げを想定しているとされる。次回FOMCは12/8-9（結果発表・SEP・ドットプロット公表は12/9、ウォーシュ議長記者会見も同日）。対象営業日12/7はブラックアウト期間中（11/28開始、12/9発表後に解除）でFRB高官発言はない。11/4のFOMC定例四半期リファンディング後と比較し、12月は3年債入札サイズ据え置き（$580億、確認）、10年・30年債再発行サイズは$390億・$220億程度と報じられている（Newsquawk、ただし日付の最終確認は取れておらず、11月時点の推定サイズ420億・250億からの下方修正の可能性があり未確認）。</p>
+<p><strong>入札</strong>：対象営業日12/7に3年債入札（$580億、12月定例四半期リファンディングの一部、12/15受渡）が実施される。結果（最高落札利回り・応札倍率・テイル・indirect bidder比率）は本稿執筆時点で未確認。評価の前提として、直近の入札トレンドは以下の通り：</p>
+<ul>
+<li>11/23 2年債（$690億）：最高落札利回り4.700%（前回4.708%から低下）、direct bidder需要が目立ったとの評価（未検証）。</li>
+<li>11/24 5年債（$700億）：最高落札利回り4.719%、応札倍率2.37倍（前回2.33倍から改善）、indirect比率54.3%、テイル+0.3bp（前回+0.4bp、直近6回平均0.9bpより良好）— 底堅い。</li>
+<li>11/25 7年債（$440億）：テイル+1bp（前回0bp、直近6回平均0.1bpから拡大）、応札倍率2.43倍（前回2.46倍）、indirect比率58.2% — やや軟調。</li>
+<li>11/9 3年債（前回、$580億）：最高落札利回り4.627%（前回4.932%から低下）、応札倍率2.53倍（前回2.62倍からやや低下）、indirect比率55.5%（15ヵ月ぶり低水準）、direct比率35.0%（過去最高）— 「わずかに下回る平均的な需要」（InvestingLive評価C−）。6週間にわたる金利低下で新発debtの魅力が相対的に低下したことが弱さの一因と分析されている。</li>
+<li>本日（12/7）の3年債入札は、前回（11/9）が15ヵ月ぶりの低いindirect比率となったことを踏まえ、海外中銀を含むindirect需要が回復するか、あるいはさらに低下するかが焦点。FOMC前日というタイミングも、投資家のポジション調整（入札前のコンセッション形成度合い）に影響しうる。</li>
+<li>今週後続の入札：12/8（火）10年債再発行入札（FOMC初日と同日）、12/10（木）30年債再発行入札（FOMC結果発表翌日、11月CPI発表と同日）。直近2回の30年債入札は応札倍率・indirect比率の低下が続いており（11/12：応札倍率2.36倍、indirect比率68.1%、前回72.3%から低下）、超長期ゾーンの需給評価の材料として12/10の結果が重要。</li>
+</ul>
+</section>
+<section id="sec-6">
+<h2>フロー・需給・ポジション動向</h2>
+<ul>
+<li><strong>CFTC建玉</strong>：10年国債先物のレバレッジドファンドは11/17時点でネットショート2,482,443枚（前週比-181,116枚、それでも2025年9月2日以来最大のネットショート）との第三者集計（CFTC原データに基づく二次情報）。弱い雇用統計などdovishサプライズが生じた場合、この積み上がったショートのカバー（ショートスクイーズ）による金利急低下リスクに留意が必要。12月以降の更新データは未確認。</li>
+<li><strong>TIC統計（海外中銀保有動向、米財務省、2026年9月末時点、既報）</strong>：海外保有の米国債総額は9兆2,410億ドル（8月末9兆3,170億ドルから減少）。日本が最大の保有国で1兆630億ドル（5ヵ月連続減少）、英国9,850億ドル、中国（本土）5,639億ドル（4ヵ月連続減少）。次回発表（10月分）は12/15予定で、今週末の入札・FOMC結果と合わせて需給評価の材料となる。</li>
+<li>11月を通じた入札需給は、2年・5年が底堅く、2年FRN・7年・30年がやや軟調というまだら模様。財政赤字拡大・発行増が構造的な逆風であることは一貫している。</li>
+<li>弱い雇用統計（大幅下方修正含む）にもかかわらず利上げ観測が崩れていないという市場の非対称な構造は、仮に12/9FOMCでウォーシュ議長が労働市場の軟化を明確に認める発言をした場合、積み上がった金利ショートのスクイーズを通じて急速な金利低下（特に前の方）につながるリスクシナリオとして意識しておくべき。</li>
+</ul>
+</section>
+<section id="sec-7">
+<h2>推奨トレード</h2>
+<h3>トレード1：2s10sスティープナー（2年債ロング・10年債ショートのスプレッド取引、または2年国債先物ロング＋10年国債先物ショート）</h3>
+<ul>
+<li>根拠：(1) 11月雇用統計はヘッドラインこそ-6,000人の落ち込みだが、9月・10月合計-78,000人の大幅下方修正、3ヵ月平均47,000人（7月以来最低）という内容を含み、労働市場の実態的な軟化を示す。(2) それでもCME FedWatchの12月利上げ確率はほとんど変化せず高止まりしており、12月利上げがほぼ確定的な中、前の方（2年）の金利はこの先の追加利上げ（2027年1月観測66%）の巻き戻しに対して非対称に反応しやすい。(3) CFTCデータでは10年国債先物のレバレッジドファンドが歴史的に大きなネットショートを抱えており（11/17時点で2025年9月以来最大）、dovishサプライズが出た場合のショートスクイーズによる前の方主導の金利低下リスクが相応にある。(4) 長期ゾーンは財政赤字拡大・発行増によるタームプレミアムが下支えとなり、前の方ほど急速には低下しにくいと見込まれる。</li>
+<li>エントリー目安：2s10sスプレッドが+20bp前後（直近推定アンカー：12/3時点+22bp）の局面でスティープナーを仕込む。</li>
+<li>利確目安：2s10sスプレッドが+35〜40bpまで拡大した時点。</li>
+<li>損切り目安：2s10sスプレッドが+10bp以下まで一段とフラット化した場合（＝FOMCが想定以上にホーキッシュなドットプロット・ガイダンスを示し、前の方が長期ゾーン以上に売られるシナリオ）。</li>
+<li>ホライズン：12/9FOMC結果発表〜12/10CPI・30年債入札結果判明までの1〜2週間程度。</li>
+<li>リスク：①12/9FOMCが利上げに加え2027年1月の追加利上げを強く示唆するホーキッシュなドットプロットを示せば、前の方が一段と売られフラット化するリスク、②本日12/7の3年債入札が弱い結果（テイル拡大・indirect比率低下）となれば、前の方自体の需給が悪化しスティープナーが機能しにくくなるリスク、③トランプ政権からウォーシュ議長への利下げ圧力による政治的ノイズで前の方が不規則に動くリスク、④本稿のカーブレベル・前日比は未確認データに依拠する部分が多く、エントリー前に実勢レベルの再確認が必須。</li>
+</ul>
+</section>
+<section id="calendar">
+<h2>翌営業日以降の注目イベント・材料</h2>
+<ul>
+<li><strong>12/7（本日）13:00 ET/日本時間翌2:00頃</strong> 3年債入札（$580億、12月定例四半期リファンディング）〔重要度：中〜高〕— 応札倍率・テイル・indirect bidder比率に注目。前回（11/9）はindirect比率15ヵ月ぶり低水準。</li>
+<li><strong>12/8（火）豪</strong> RBA政策金利決定〔重要度：中〕— CommBank・NAB・Westpacはホールド予想、ANZは利下げ予想と予想が分かれる。グローバル金利地合いへの波及に留意。</li>
+<li><strong>12/8（火）米</strong> 10年債再発行入札（$390億程度、未確認）〔重要度：高〕— FOMC初日と同日実施。</li>
+<li><strong>12/8-9 米</strong> FOMC（政策金利発表・SEP・ドットプロット公表は12/9 14:00ET、ウォーシュ議長記者会見14:30ET）〔重要度：高〕— 12月25bp利上げはほぼ確定的に織り込まれており（複数二次情報で94〜97%）、焦点は声明文・ドットプロットが2027年1月以降の追加利上げをどの程度明確に示唆するか。</li>
+<li><strong>12/10（木）米</strong> 11月CPI〔重要度：高〕— FOMC直後の発表で、追加利上げの是非を巡る裁定材料。</li>
+<li><strong>12/10（木）米</strong> 30年債再発行入札（$220億程度、未確認）〔重要度：中〕— 直近2回の入札で応札倍率・indirect比率が低下傾向、需給評価の鍵。</li>
+<li><strong>12/11（金）米</strong> 政府資金繋ぎ予算（CR）期限〔重要度：高〕— シャットダウンリスクがFOMC直後の金利・リスクセンチメントに影響する可能性。</li>
+<li><strong>12/15（火）米</strong> TIC統計（10月分、海外中銀の米国債保有動向）〔重要度：低〜中〕— 日・英・中の保有減少トレンドが継続するか。</li>
+<li><strong>12/15-16 スウェーデン</strong> Riksbank政策金利決定〔重要度：低（グローバル金利地合いへの波及度は限定的）〕。</li>
+<li><strong>12/16-17 欧</strong> ECB理事会〔重要度：中（グローバル同時タイトニングの文脈でUSTにも波及しうる）〕。</li>
+<li><strong>12/17 英</strong> BOE金融政策委員会〔重要度：中〕。</li>
+<li><strong>12/17-18 日</strong> 日銀金融政策決定会合〔重要度：中（JGB-UST相対価値、グローバル金利連動の観点）〕。</li>
+</ul>
+</section>
+<section id="sources"><h2>情報源</h2><details class="src-details"><summary>すべて表示</summary><div class="src-body"><p>- [US non farm payrolls fall by 6,000, dollar and Treasury yields retreat - FXEmpire](https://fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Treasury yields slid after a surprise November jobs dip - Finimize](https://finimize.com/content/treasury-yields-slid-after-a-surprise-november-jobs-dip)（WebSearch経由、取得日時：2026-12-07）</p><p>- [November payrolls fall unexpectedly but unemployment drops to 4.0% - TheStreet Pro](https://pro.thestreet.com/market-commentary/november-payrolls-fall-unexpectedly-but-unemployment-drops-to-4-0)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Fed rate hike still in play despite disappointing jobs data - RealEstateNews.com](https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data)（WebSearch経由、取得日時：2026-12-07）</p><p>- [What does the weak jobs report mean for interest rates? Experts weigh in - ABC News](https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Fed rate hike seen next week, with two on tap in 2027 - Kitco/Reuters](https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Despite weak jobs report, Fed remains on track for rate hike - American Banker](https://www.americanbanker.com/news/despite-weak-jobs-report-fed-remains-on-track-for-rate-hike)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Traders Now See the Fed Hiking Rates in December and Again in January - 247wallst.com](https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In - 247wallst.com](https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [The 2026 rate path just got rewritten by a single negative jobs report - StoneX](https://www.stonex.com/en/insights/the-2026-rate-path-just-got-rewritten-by-a-single-negative-jobs-report/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [US Nov NFP implications for Treasury yields and the Fed's decision - InvestingCube](https://www.investingcube.com/forex/us-nov-nfp-implications-for-treasury-yields-and-the-feds-decision/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Treasury Yields &amp; Bond Market · December 2026 - StockMarketWatch](https://stockmarketwatch.com/bonds/reports/december-2026)（WebSearch経由、取得日時：2026-12-07）</p><p>- [US Treasury to sell USD 58bln of 3-year notes on December 7th, USD 39bln of 10-year notes on December 8th and USD 22bln of 30-year bonds on December 10th - Newsquawk](https://www.newsquawk.com/headlines/us-treasury-to-sell-usd-58bln-of-3-year-notes-on-december-7th-usd-39bln-of-10-year-notes-on-december-8th-and-usd-22bln-of-30-year-bonds-on-december-10th-all-settling-december-15th)（WebSearch経由、取得日時：2026-12-07、年次は推定・未確定）</p><p>- [Tentative Auction Schedule Q4 2026 - home.treasury.gov（PDF、WebSearchスニペット経由）](https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf)（WebSearch経由、取得日時：2026-12-07）</p><p>- [US 3-year Treasury auction draws weak demand as bid/cover hits lowest since August 2025 - PrimeXBT](https://primexbt.com/news/us-3-year-treasury-auction-draws-weak-demand-as-bid-cover-hits-lowest-since-augu/)（WebSearch経由、取得日時：2026-12-07、11/9入札）</p><p>- [U.S. Treasury sells $58 billion of 3-year notes at a high yield of 4.627% - InvestingLive](https://investinglive.com/news/u-s-treasury-sells-58-billion-of-3-year-notes-at-a-high-yield-of-4-627/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [US sells USD 70bln of 5-year notes; Tail 0.3bps - Newsquawk](https://www.newsquawk.com/headlines/us-sells-usd-70bln-of-5-year-notes-tail-03bps)（WebSearch経由、取得日時：2026-12-07、既報）</p><p>- [US sells USD 44bln of 7-year notes; Tail 1bps - Newsquawk](https://www.newsquawk.com/headlines/us-sells-usd-44bln-of-7-year-notes-tail-1bps)（WebSearch経由、取得日時：2026-12-07、既報）</p><p>- [US sells USD 58bln of 3-year notes; Tail 0.6bps - Newsquawk](https://www.newsquawk.com/headlines/us-sells-usd-58bln-of-3-year-notes-tail-06bps)（WebSearch経由、取得日時：2026-12-07）</p><p>- [10-Year Treasury Note COT Report - meltvalue.com](https://meltvalue.com/cot-report/10-year-treasury)（WebSearch経由、取得日時：2026-12-07、CFTC原データに基づく二次集計）</p><p>- [The Credit Market Lens: Rich Spreads, Cheap Treasuries, and an Incomplete Explanation - PIMCO](https://www.pimco.com/us/en/insights/the-credit-market-lens-rich-spreads-cheap-treasuries-and-an-incomplete-explanation)（WebSearch経由、取得日時：2026-12-07）</p><p>- [RBA pause increasingly likely after November's split vote - CommBank](https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html)（WebSearch経由、取得日時：2026-12-07）</p><p>- [RBA December 2026 Meeting - rbaratewatch.com](https://rbaratewatch.com/rba-meeting/december-2026/)（WebSearch経由、取得日時：2026-12-07）</p><p>- [Press notice TIC for Sep 2026 - home.treasury.gov（PDF、WebSearchスニペット経由、既報）](https://home.treasury.gov/system/files/136/Press-notice-TIC-for-Sep-2026.pdf)（WebSearch経由、取得日時：2026-12-07）</p><p>※ home.treasury.gov、treasurydirect.gov、federalreserve.gov、bls.gov、cftc.govへの直接WebFetchは本環境のネットワーク制約（DNS解決エラー）により終日失敗し、WebSearch経由の二次情報で代替した。対象営業日（12/7）当日の確定引け値・3年債入札結果は本稿執筆時点で未確認であり、実務での利用にあたっては社内端末（Bloomberg/Reuters）での再確認を推奨する。</p></div></details></section>
+</article>
+</div>
+<footer class="foot">
+金融市場リサーチ — 自動生成レポート
+<div class="legal"><p>本サイトの情報は情報提供のみを目的としており、特定の金融商品の売買を勧誘するものではありません。内容は執筆時点の情報に基づく分析・見解であり、正確性・完全性を保証するものではなく、将来の市場動向を保証するものでもありません。記載内容にはAIによる自動生成部分を含みます。実際の投資判断は、利用者ご自身の責任において行ってください。本サイトの情報の利用により生じたいかなる損害についても、作成者は責任を負いません。本サイトは限定した関係者内での共有を目的としており、URL・合言葉の第三者への転送はご遠慮ください。</p></div>
+</footer>
+<script src="../assets/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d82a3b033cff49d793a11433e0fb0c46"}'></script>
+</body>
+</html>
