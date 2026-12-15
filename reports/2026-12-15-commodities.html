@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-12-15 コモディティストラテジーノート</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#A8672E">
+</head>
+<body>
+<script>
+(function(){
+  try {
+    if (localStorage.getItem('mr_authed') !== '1') {
+      location.replace('../index.html');
+    }
+  } catch (e) {
+    location.replace('../index.html');
+  }
+})();
+</script>
+<header class="masthead">
+  <div class="eyebrow"><a href="../index.html">&larr; 一覧に戻る</a><a href="2026-12-15.html">統合レポートを見る</a><span>2026-12-15</span></div>
+  <h1 class="title">2026-12-15 コモディティストラテジーノート</h1>
+  <div class="range"></div>
+</header>
+<div class="agentrow"><div class="label">個別ノート（各担当AI）</div><div class="track">
+    <a href="2026-12-15-fx.html">為替</a>
+    <span class="current">コモディティ</span>
+    <a href="2026-12-15-jgb.html">円債</a>
+    <a href="2026-12-15-ust.html">米国債</a>
+    <a href="2026-12-15-intl-bonds.html">外債</a>
+    <a href="2026-12-15-jp-equity.html">日本株式</a>
+    <a href="2026-12-15-us-equity.html">米国株式</a>
+    <a href="2026-12-15-politics.html">政治・地政学</a>
+    <a href="2026-12-15-economist.html">マクロ経済</a>
+    </div></div>
+<nav class="jump" aria-label="セクション">
+  <div class="track">
+    <a href="#sec-1">サマリー</a>
+    <a href="#sec-2">値動きの時系列解説</a>
+    <a href="#sec-3">主要商品</a>
+    <a href="#sec-4">フロー・需給・ポジション動向</a>
+    <a href="#sec-5">推奨トレード</a>
+    <a href="#calendar">翌営業日以降の注目イベント・材料</a>
+  </div>
+</nav>
+<div class="wrap">
+<article>
+<section id="sec-1">
+<h2>サマリー</h2>
+<p>データ取得上の制約を冒頭に一括記載する。本セッションではCFTC・EIA・BLS・Census・統計局（stat.go.jp）を含め、試行した一次情報ドメインへの直接WebFetchは全て`getaddrinfo ENOTFOUND`で失敗し、原則WebSearchのスニペット経由の二次情報（metalcharts.org、Newsquawk、investinglive、Kitco／USAGOLD、Bert Beckmannニュースレター、Reuters/Bloomberg配信を引用する報道等）に依拠した。加えて、対象営業日である12/15（火）および前営業日12/14（月）の実際のセッション内値動き（具体的な引け値・高値安値）は、本稿執筆時点でWebSearchの索引にほぼ反映されておらず確認できなかった（本リポジトリの前稿・統合レポート`daily/2026-12-14.md`でも同一の制約が9エージェント共通で報告されており、本環境固有の時間的ギャップとみられる）。このため本稿は、確認できた最後の確定セッションである<strong>12/11（金）NY引け</strong>を直近アンカーとし、週末（12/12〜13）および12/14にかけて判明した確定済み・予定済みの材料（米つなぎ予算可決、仏信任投票否決、G20マイアミサミット開幕、Iraq-OPEC内紛、EIA在庫統計、IEA月報等）を踏まえて地合いを整理する構成とした。個々の数値には都度「未確認」「推定」を付す。</p>
+<ul>
+<li>震源は12/10（木）NY時間。米11月CPIはコア加速（前年比+2.9%）・FOMCドット上方修正（2027年末中心値4.60%）に加え、英AIインフラ企業Nscale（Nvidia出資先）のAnthropic向けデータセンター建設が資金調達難で一時停止と報じられ「AI資金調達懸念」が点火。NYダウ-3.13%・VIX+26.5%（約26へ）という株急落・ドル全面高（DXY+1.1%、21ヵ月ぶり高値）が同時進行し、金・銀は急落（-3.9%・-8.2%、推定）。</li>
+<li>12/11（金）はIEA12月版報告（2027年供給見通しを-130万b/d下方修正、需給過剰縮小というやや強気材料）にもかかわらずWTI-5.75%・Brent-6.00%と急落（8月来安値）、一方で金・銀・米株（特に半導体）は売られ過ぎの反動で反発。EIA週次統計は12/9発表分で予想超の在庫積み増し（+236.1万バレル、予想+131.3万バレル）が確認され、4週連続の在庫積み増しとなっていた。</li>
+<li>週末（12/12〜13）にかけ、米上院のつなぎ予算可決（82対14、2027年3月19日まで資金確保、トランプ大統領12/12署名）と仏ルコルニュ内閣への不信任動議2本否決がいずれも「回避」方向で決着し、ヘッドラインリスクは一部後退。一方、Iraq-OPEC間の生産能力査定を巡る対立（イラクは11月末にOPEC脱退検討と報じられたが12/2に否定、「純粋に技術的」と説明）は未解決で、OPEC+は2027年通期クオータの設定を再び先送りしたまま2027年第1四半期分のみ据え置いた。</li>
+<li>本日12/14-15（マイアミ時間）にG20首脳会議が開催中（米国として1945年の国連創設以来初の自国開催、習近平・モディ両首脳出席）。トランプ大統領は米中貿易休戦（釜山合意、2027年1月10日期限）の延長を表明済みだが、大型の新規合意は見込まれていない。週後半（12/16〜18）にはECB・BOE・日銀という主要中銀3連発（ECB・日銀は利上げがほぼコンセンサス、BOEは英GDP下振れを受け見方が割れる）を控えており、ドル・実質金利を経由して貴金属・原油の地合いを左右する最大の変動要因となる。</li>
+</ul>
+</section>
+<section id="sec-2">
+<h2>値動きの時系列解説</h2>
+<ul>
+<li><strong>12/7（月）</strong>：IEA11月版報告（前月分）の供給過剰観測を背景に原油が続落（Brent-1.9%、WTI-1.88%）。金-0.2%、銀-2.0%とFOMC週入りを控え小幅安（metalcharts.org）。</li>
+<li><strong>12/8（火、FOMC初日）</strong>：サウジのガス施設へのドローン攻撃報道で原油が反発（Brent+0.96%、WTI+0.86%）。金-0.6%、銀-0.4%とFOMC結果待ちで小動き。</li>
+<li><strong>12/9（水、FOMC結果発表日）</strong>：米市場午前はEIA週次統計（週終わり12/4分）の予想超の在庫積み増し（+236.1万バレル、予想+131.3万バレル、ガソリン+約440万バレル、クッシング-53万バレル、稼働率97.7%、4週連続の積み増し）を嫌気し原油が軟調。14:00ET FOMCは25bp利上げ（FF4.00〜4.25%、全員一致）、SEPは2027年末中心値を4.60%に上方修正し金が一時急落（3,718ドル近辺）したが、ウォーシュ議長会見後にドルが反落し金・銀は急反発（引けは金+1.95%程度・銀+4.2%程度、推定）。</li>
+<li><strong>12/10（木、米11月CPI発表日＋AI資金調達懸念）</strong>：8:30ET BLS発表の総合CPIは前年比+3.7%（横ばい、予想+3.8%をやや下回る）・前月比-0.1%（ガソリン安が主因）、コアは前月比+0.2%・前年比+2.9%（9月2.6%から加速）。コア加速とFOMCのタカ派ドットが相まってドルが21ヵ月ぶり高値（DXY105.34、12/10終値、FXStreet）まで急伸する中、英AIインフラ企業Nscale（Nvidia出資先）のAnthropic向けデータセンター建設が資金調達難で一時停止と報じられ「AI資金調達懸念」が点火。NYダウ-1,586.58ドル（-3.13%）・ナスダック-729.04pt・VIX+26.5%（約26）という株急落と米10年金利低下（-4bp、4.92%）・ドル全面高が同時進行する異例の組み合わせとなり、金-3.9%（推定終値3,683ドル近辺）・銀-8.2%（推定）と急落。原油はドル高・供給過剰観測の綱引きでWTI-0.12%、Brent+0.54%とまちまち。</li>
+<li><strong>12/11（金）</strong>：IEA12月版石油市場報告が発表され、2027年世界供給見通しを-130万b/d下方修正（106.9百万b/d、地政学リスクとOPEC+の2027年クオータ未設定が背景）、2027年需給過剰見通しも約380万b/dから約250万b/dへ縮小させる、方向性としてはやや強気寄りの内容だったが、薄商い・ドル高持続・供給過剰観測の根強さを背景に原油は大幅続落（WTI-5.75%＝77.20ドル、Brent-6.00%＝84.77ドル、ともに8月初旬以来の安値、週間でもBrent-7.49%・WTI-7.16%と2週連続安）。一方、前日の急落からの反動で金+1.32%（3,732.06ドル）・銀+1.6%（推定）・プラチナ+1.25%（1,308.05ドル）と貴金属は反発。米国株も半導体株（PHLX半導体指数+4.2%）主導で反発した一方、日経平均・KOSPIはAI資金調達懸念の波及で大幅安（日経-3.76%、KOSPIはサイドカー発動）。銅はCOMEXで-0.29%（5.4885ドル/lb）とやや軟調。同日深夜（NY時間）、米上院がつなぎ予算を82対14で可決し、仏国民議会もルコルニュ内閣への不信任動議2本をいずれも否決。</li>
+<li><strong>12/12〜13（土日）</strong>：市場休場。トランプ大統領が12/12につなぎ予算に署名（2027年3月19日まで政府資金確保）。Iraq-OPEC間の生産能力査定対立は未解決のまま持ち越し。</li>
+<li><strong>12/14（月）</strong>：G20マイアミ首脳会議が開幕（米国として国連創設以来初の自国開催）。OPEC月報（MOMR）の発表が予定されていたとみられるが（Bert Beckmannニュースレター掲載の経済カレンダー経由）、本稿では具体的な発表内容を裏取りできなかった（未確認）。日銀短観（12月調査）も発表予定だったが結果は未確認。当日のセッション内の実際の商品価格の値動きは本稿執筆時点で確認できない（未確認）。</li>
+<li><strong>12/15（火、本稿対象営業日）</strong>：G20サミット2日目。米11月PPI（BLS、8:30ET発表予定、確認済みスケジュール）が本日のNY時間の注目材料。東京時間朝からNY引けまでの実勢値は本稿執筆時点で確認できない（未確認）。前週末の「原油は供給過剰観測・ドル高・薄商いの重なりで急落、貴金属は反発」という地合いが継続するか、週明け以降のG20・中銀ウィークを控えたポジション調整で変化するかが焦点（推定）。</li>
+</ul>
+</section>
+<section id="sec-3">
+<h2>主要商品</h2>
+<p>（直近の確定値は12/11（金）引け。12/14〜15の実勢値は未確認）</p>
+<ul>
+<li><strong>WTI原油</strong> 77.20ドル/bbl（12/11引け、前日比-5.75%、8月初旬以来の安値、週間-7.16%）— IEA12月版報告は2027年供給見通しを下方修正し需給過剰縮小を示唆したが、薄商い・ドル高・EIA在庫積み増し（4週連続）が優勢となり急落。12/14〜15の実勢値は未確認。</li>
+<li><strong>Brent原油</strong> 84.77ドル/bbl（12/11引け、前日比-6.00%、週間-7.49%）— WTIと同様の構図。ホルムズ海峡・ガルフ海域のタンカー攻撃は12/8〜9時点で継続確認（IMO集計155件）だが、価格形成への反映はIEAの需給見通し・ドル指数・在庫統計に対し限定的。</li>
+<li><strong>天然ガス（Henry Hub）</strong> 直近の確定スポット値は未確認。EIA12月版STEOは2026年通年平均3.42ドル/MMBtu、2027年通年平均2.91ドル/MMBtu（暖冬前提）と予測。S&amp;P Global（12/9付）は12月中旬にかけ中西部北部・北東部で今シーズン最強の寒波を予想しており、地域的な価格押し上げ要因として注視。</li>
+<li><strong>金（Gold, spot）</strong> 3,732.06ドル/oz（12/11引け、前日比+1.32%、metalcharts.org推定）— 12/9FOMC後の急落→ウォーシュ会見後の急反発というV字の後、12/10CPI発表日はコア加速＋タカ派ドット＋「AI資金調達懸念」のダブルパンチでドルが21ヵ月ぶり高値まで急伸し金は-3.9%（推定）へ急落。12/11は売られ過ぎの反動に加え、株式市場（特に半導体）と歩調を合わせる形で反発した点が特徴的（ドル単独要因ではなくリスク心理全般の反動とみられる）。</li>
+<li><strong>銀（Silver, spot）</strong> 推定43.8〜44ドル台/oz（12/11、前日比+1.6%、metalcharts.org推定。Fortune記載の12/11・8時ET時点では43.93ドル）— 12/9+4.2%→12/10-8.2%→12/11+1.6%と金以上に振れ幅が大きい。CFTC建玉面ではネットショート化が指摘されており、ショートカバーが反発の一因となった可能性（推定）。</li>
+<li><strong>プラチナ（Platinum）</strong> 1,308.05ドル/oz（12/11、前日比+1.25%、日中レンジ1,262.22〜1,319.57ドル）— 金・銀に連れた値動き。SMM（中国系情報サイト、12/10付）はFOMC後にプラチナ・パラジウムが早朝取引で上昇した一方、現物市場の供給過剰でディスカウント幅が拡大したと報じている（未確認・参考情報）。</li>
+<li><strong>銅（COMEX）</strong> 5.4885ドル/lb（12/11、前日比-0.29%、日中レンジ5.4225〜5.5645ドル）— 11月末の2026年安値（5.25ドル/lb）からは戻しているが、12/9の5.60ドル超からはやや軟化。LME3ヵ月銅は12/3時点で約12,322ドル/トン（11/25比+4.8%）。米国の精製銅輸入関税（2027年から15%、未確定）を巡る不透明感とCOMEX-LMEの裁定、中国需要の鈍さ（不動産完工の低迷）が重石（二次情報、未確認箇所あり）。</li>
+</ul>
+</section>
+<section id="sec-4">
+<h2>フロー・需給・ポジション動向</h2>
+<p>CFTC・EIA等一次データへの直接アクセスは本セッションでも不可のため、以下は既報の二次情報に基づく。</p>
+<ul>
+<li><strong>CFTC建玉（COT、11/24〜12/1時点データ、FXStreet・Saxo・Kitco経由二次情報）</strong>：銀はコマーシャル筋が過去163レポート分のレンジで強気（ロング）の極値、金もコマーシャル・大口投機筋双方が過去143レポート分の極値に達しているとの分析（Kitco、11/23付）。Saxoの12/7時点分析では投機筋の持ち高整理（ロング解消・ショート継続）が進み、銀のネットショートは約2,700枚程度で高止まり、銅のネットロングは前週比-21%の約18,200枚（20ヵ月ぶり低水準）に縮小。全体として貴金属・銅とも投機筋のポジションは防御的で、ポジティブな材料が出れば反応しやすい地合いとされる。12/8時点データ（CFTCサイトでは確認できたが、WebFetch不可のため建玉カテゴリー別の具体数値は本稿では裏取りできず、未確認）。</li>
+<li><strong>金ETFフロー（WGC Goldhub、11月分、12/8発表）</strong>：世界の金ETFは11月に約16億ドルの流出（21.5トン）となり、4ヵ月続いた流入streakが途切れた。AUMは7%減の5,020億ドル、保有残高は4,254トンへ減少。北米（-11.3トン）が流出を主導し、欧州も-9.8トン、一方インドは約10億ドルの流入と対照的。年初来では依然として約400億ドル・225トンの流入超（Proactive Investors、MiningMX経由）。</li>
+<li><strong>原油の需給・政策動向</strong>：EIA週次統計（12/9発表、週終わり12/4分）は商業在庫+236.1万バレル（予想+131.3万バレルを上回る）、ガソリン+約440万バレル、クッシング-53万バレル、稼働率97.7%と、4週連続の在庫積み増しを確認。Baker Hughesの週次リグカウント（週終わり12/4）は油井リグ数470基で横ばい、1.5年ぶり高水準を維持しており、米供給サイドの底堅さを示唆。OPEC+は2027年第1四半期分の生産目標を3ヵ月連続で据え置いたが、イラクとサウジアラビアの生産能力査定を巡る対立（イラクの能力評価予備値4.9百万b/dをイラク側が過小評価と主張）で2027年通期のクオータ設定に進展がなく、OPEC+が協調減産・増産の両面で機動的に動ける状態にないことを示唆している。</li>
+<li><strong>ドル・実質金利経由の影響</strong>：12/10のCPI発表＋AI資金調達懸念を受け、ドル指数（DXY）は105.34（12/10終値）まで上伸し21ヵ月ぶり高値を試した。12/11はドルがやや一服し金・銀が反発した構図。週後半のECB・BOE・日銀3中銀会合の結果次第でドルの方向感がさらに変化し得る点に最大限の注意が必要。</li>
+</ul>
+</section>
+<section id="sec-5">
+<h2>推奨トレード</h2>
+<h3>トレード1：金（Gold）買い（押し目買い、ドル高一服・中銀ウィークのボラティリティ耐性を狙う）</h3>
+<ul>
+<li>根拠：12/10はコアCPI加速（+2.9%）とFOMCのタカ派ドット（2027年末中心値4.60%）に加え「AI資金調達懸念」による株急落・ドル全面高が重なり金は-3.9%（推定）と急落したが、12/11は売られ過ぎの反動に加え、株式（特に半導体）の反発と歩調を合わせる形で+1.32%反発した。これはドル単独要因ではなく、リスク心理全般の落ち着き・分散投資需要が効いている可能性を示唆する。COT分析（Kitco 11/23、Saxo 12/7）は投機筋のポジションが既に防御的（ロング縮小・ショート温存）で、金・銀ともコマーシャル筋は強気の極値に近いと指摘しており、下値余地は限定的とみられる。WGCデータでは11月に四ヵ月ぶりのETF流出となったものの年初来では依然400億ドル超の流入超で、インドは11月も流入超を継続。週後半のECB・日銀の利上げ（ほぼコンセンサス）実現後にドル高が一服すれば、戻りを試しやすい。</li>
+<li>エントリー目安：3,650〜3,730ドル/oz（12/10安値圏〜12/11終値圏からの押し目。執行前に12/14〜15の実勢水準を再確認必須）</li>
+<li>利確目安：3,850〜3,900ドル/oz（12/9FOMC後の高値圏の再試し）</li>
+<li>損切り目安：3,620ドル/oz（12/10の推定終値圏を明確に下抜け、ドル高・タカ派トーンがさらに強まる場合）</li>
+<li>ホライズン：1〜2週間程度（12/16〜18のECB・BOE・日銀会合、米PPI（12/15）・小売売上高（12/16）を見ながら調整）</li>
+<li>リスク：（1）コアCPIの加速トレンドが続き1月FOMCでの追加利上げ観測が一段と強まれば、ドル高・金安が継続するリスク。（2）BOEが利上げを見送り・ECBが据え置きに転じるなど、想定と異なる中銀結果が出た場合のドルの逆行リスク。（3）G20での米中貿易摩擦再燃、AI資金調達懸念の再燃・鎮静化いずれの方向にも振れ得る不確実性。</li>
+</ul>
+<h3>トレード2：WTI原油 売り（戻り売り、供給過剰ファンダメンタルズの確認を根拠とした方向転換）</h3>
+<ul>
+<li>根拠：前稿（12/11時点）では地政学リスクプレミアムの残存を根拠にWTIの短期リバウンドを想定したが、その後に確認できた材料は供給過剰シナリオをむしろ補強する内容が中心である。EIA週次統計は4週連続の商業在庫積み増し（直近+236.1万バレル、予想を大幅超過）を示し、Baker Hughesの週次リグカウントは1.5年ぶり高水準（470基）で横ばいと米供給の底堅さを裏付けた。IEA12月版報告は2027年供給見通しを下方修正しつつも4Q26・2027年ともに需給過剰（サープラス）継続を予測しており、方向性としては「過剰縮小」であって「過剰解消」ではない。さらにOPEC+はイラク・サウジ間の生産能力査定対立により2027年通期クオータの設定に進展がなく、協調的な供給調整機能が事実上停止している。ホルムズ海峡・ガルフ海域のタンカー攻撃という地政学リスクプレミアムは残存するが、12/11には同リスクが継続する中でもIEAのやや強気な材料を無視して大幅続落しており、直近の値動きはファンダメンタルズ（在庫・供給統計）がヘッドラインリスクを上回って価格を支配する局面にあることを示唆する。8月来安値まで売られた反動でのテクニカルな戻りは想定されるが、その戻りを戻り売りの機会と捉える。</li>
+<li>エントリー目安：WTI 80.00〜82.50ドル/bbl（12/8〜12/9終値圏への戻りを確認してからの戻り売り。執行前に12/14〜15の実勢水準を再確認必須）</li>
+<li>利確目安：WTI 74.00〜75.50ドル/bbl（8月安値圏の再試し〜明確な下抜け）</li>
+<li>損切り目安：WTI 84.50ドル/bbl（IEA報告発表前の水準を上抜け、供給過剰観測が大きく後退する場合）</li>
+<li>ホライズン：数日〜2週間程度（週内のEIA週次在庫統計、ホルムズ情勢、G20の米中通商ヘッドライン、ECB・BOE・日銀会合後のドル動向を見ながら調整）</li>
+<li>リスク：（1）ホルムズ海峡・ガルフ海域での攻撃激化、またはイラクが実際にOPEC脱退・生産混乱に至った場合の急反発リスク（地政学リスクプレミアムの急拡大）。（2）G20での米中貿易合意拡大観測が強まり、需要見通しが上方修正されるリスク。（3）ドルが中銀ウィークを経て軟化し、商品全般への資金流入が強まるリスク。（4）12/14〜15のOPEC月報（MOMR）の内容が本稿では裏取りできておらず、仮に強気な内容だった場合はトレードの前提が崩れる可能性。</li>
+</ul>
+</section>
+<section id="calendar">
+<h2>翌営業日以降の注目イベント・材料</h2>
+<ul>
+<li><strong>12/15（火、本日） 8:30ET（22:30頃JST） 米11月PPI（BLS、確認済みスケジュール）</strong>〔重要度：高〕— 1月FOMCの追加利上げ確率・ドル指数に直結。結果は本稿執筆時点で未確認。</li>
+<li><strong>12/16（水） 8:30ET 米11月小売売上高（Census Bureau、確認済みスケジュール）</strong>〔重要度：高〕— Q4 GDP動向とFedの利上げ継続観測に影響。</li>
+<li><strong>12/16（水） ECB理事会初日（会合は16〜17日の2日間）</strong>〔重要度：高〕— MUFG・Newsquawk等の事前見通しでは25bp利上げ（預金金利2.75%、主要リファイナンス金利2.90%前後）がほぼコンセンサス。</li>
+<li><strong>12/17（木） ECB政策金利発表・BOE金融政策委員会</strong>〔重要度：高〕— ECBは利上げがほぼコンセンサスだが、BOEは英10月GDP下振れ（前月比0.0%、予想+0.1%未達）を受け利上げ・据え置きの見方が拮抗。ドル指数・クロス円経由で貴金属・原油にも波及し得る。</li>
+<li><strong>12/17〜18 日銀金融政策決定会合</strong>〔重要度：高〕— Reuters調査（エコノミスト70人）は全員が25bp利上げ（1.50%へ）を予想する極めて高いコンセンサス。結果は12/18午前（JST）に公表見込み、植田総裁会見は同日午後の見込み。円金利・円の方向性次第でアジアの金現物需要・LME銅建玉等に影響しうる。</li>
+<li><strong>12/18（金） 日本11月全国CPI（総務省統計局、二次情報経由確認）</strong>〔重要度：中〕— 日銀会合直後の発表となり、2027年の追加利上げパス評価の材料。</li>
+<li><strong>随時（通常水曜、祝日等でずれる可能性） EIA週次石油在庫統計</strong>〔重要度：高〕— 直近（12/9発表分）は4週連続の積み増し。次回発表の内容を要確認。</li>
+<li><strong>週内（日時未確認） 中国11月鉱工業生産・小売売上高等の経済活動指標</strong>〔重要度：中〕— Newsquawkの週間カレンダーで言及されているが具体的日時は本稿で確認できず。中国敏感資産（銅等産業金属、豪ドル）への影響に注視。</li>
+<li><strong>12/14〜15（マイアミ） G20首脳会議</strong>〔重要度：中〜高〕— 米国として国連創設以来初の自国開催。トランプ大統領は米中貿易休戦（釜山合意、2027年1月10日期限）延長を表明済みだが大型新規合意は未定。サミット関連ヘッドラインは産業金属・豪ドル等「中国敏感資産」のボラティリティ要因。</li>
+<li><strong>随時 Iraq-OPEC間の生産能力査定対立</strong>〔重要度：中〜高〕— イラクは12/2にOPEC脱退意図を否定したが、2027年通期クオータの設定は依然先送り。対立の帰趨はOPEC+の協調供給調整能力を左右し、原油の中期的な需給バランス観に直結。</li>
+<li><strong>随時 ホルムズ海峡・ガルフ海域のタンカー攻撃動向</strong>〔重要度：高〕— 12/8〜9時点でIMO集計155件（地域内）。週明け以降の新規事案の有無は本稿で未確認、継続的なフォローが必要。</li>
+<li><strong>2027年1月26〜27日 FOMC（次回会合、FRB公式カレンダー）</strong>〔重要度：高〕— SEP／ドットプロットは2027年末FF金利中心値を4.60%に上方修正済み。12/15のPPI・12/10のコアCPI加速を受けた最新の市場織り込みは本稿で未確認。</li>
+<li><strong>随時 冬季天候・天然ガス需給</strong>〔重要度：中〕— S&amp;P Global（12/9付）は12月中旬にかけ中西部北部・北東部で今シーズン最強の寒波を予想。EIA12月版STEOは暖冬前提でHenry Hubを前年冬季より低めに見込んでいるが、寒波発生時は地域的な価格スパイクのリスク。</li>
+</ul>
+</section>
+<section id="sources"><h2>情報源</h2><details class="src-details"><summary>すべて表示</summary><div class="src-body"><p>- [US CPI inflation holds at 3.7% in November as gasoline prices fall - stockanalysis.com](https://stockanalysis.com/news/cpi-inflation-november-2026/)（取得：2026-12-15、WebSearchスニペット経由、12/10付）</p><p>- [US dollar index tests 21-month high as CPI bolsters Fed outlook - FXStreet](https://www.fxstreet.com/news/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703)（取得：2026-12-15、WebSearchスニペット経由、12/10付、DXY105.34）</p><p>- [Metals market report for Monday, December 7 / Tuesday 8 / Wednesday 9 / Thursday 10 / Friday 11, 2026 - metalcharts.org](https://metalcharts.org/market-report)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [Gold Firms Near $3,700 as Oil Tumbles and Yields Ease; Silver Lags, Ratio Climbs to 86 - USAGOLD](https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/)（取得：2026-12-15、WebSearchスニペット経由、12/11付）</p><p>- [current price of silver 12 11 2026 / 12 10 2026 / 12 9 2026 - Fortune](https://fortune.com/article/current-price-of-silver-12-11-2026/)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report](https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm)（取得：2026-12-15、WebSearchスニペット経由、12/9付）</p><p>- [IEA OMR: 2027 oil surplus will be smaller than previously expected - Newsquawk](https://www.newsquawk.com/headlines/iea-omr-says-the-2027-oil-surplus-will-be-smaller-than-previously-expected-global-oil-supply-to-exceed-demand-by-25mln-bpd-in-2027-in-its-base-case-prev-38mln-bpd)（取得：2026-12-15、WebSearchスニペット経由、12/11付）</p><p>- [Oil Market Report - December 2026 - IEA](https://www.iea.org/reports/oil-market-report-december-2026)（取得：2026-12-15、WebSearchスニペット経由。IEA一次情報への直接WebFetchは不可のため二次情報経由）</p><p>- [EIA weekly US crude oil inventories +2361K vs +1313K expected - investinglive.com](https://investinglive.com/commodities/eia-weekly-us-crude-oil-inventories-2361k-vs-1313k-expected/)（取得：2026-12-15、WebSearchスニペット経由、12/9付）</p><p>- [US crude stocks, gasoline and distillate inventories rise - EIA says - BOE Report/Reuters](https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/)（取得：2026-12-15、WebSearchスニペット経由、12/9付）</p><p>- [Weekly Crude Oil Storage as of December 4, 2026 - oilandgas360.com](https://www.oilandgas360.com/crude-inventories-12-4/)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [Crude Prices Decline on Risk-Off Sentiment and Possible Global Surplus - Webull/Barchart](https://www.webull.com/news/16036310976717824)（取得：2026-12-15、WebSearchスニペット経由。Baker Hughesリグカウント470基、1.5年ぶり高水準）</p><p>- [Iraq considers suspending OPEC membership over oil production dispute - Gulf News](https://gulfnews.com/business/energy/iraq-considers-suspending-opec-membership-over-oil-production-dispute-1.500766480)（取得：2026-12-15、WebSearchスニペット経由、11/30付）</p><p>- [Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Khaleej Times](https://www.khaleejtimes.com/business/energy/iraq-denies-intention-suspend-opec-membership)（取得：2026-12-15、WebSearchスニペット経由、12/2付）</p><p>- [Senate Passes Three-Month Spending Bill to Avert Shutdown - Air &amp; Space Forces Magazine](https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/)（取得：2026-12-15、WebSearchスニペット経由、12/11付）</p><p>- [Senate Averts Govt Shutdown In 82-14 Funding Vote - joemygod.com](https://www.joemygod.com/2026/12/senate-averts-govt-shutdown-in-82-14-funding-vote/)（取得：2026-12-15、WebSearchスニペット経由、12/11付）</p><p>- [Newsquawk Weekly Economic Release 13-18th December 2026 / Week in Focus 14-18th Dec 2026 - Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [MUFG European Macro, 11 December 2026（ECB 25bp利上げ予想） - MUFG Research](https://www.mufgresearch.com/macro/european-macro-11-december-2026/)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [BoE set to cut and BoJ set to hike as markets drift into Christmas - FXStreet](https://www.fxstreet.com/analysis/boe-set-to-cut-and-boj-set-to-hike-as-markets-drift-into-christmas-202512111130)（取得：2026-12-15、WebSearchスニペット経由、12/11付）</p><p>- [What's on tap next week? US retail sales and three big central bank decisions - investinglive.com](https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [BLS PPI release schedule（2026年11月分は12/15発表） - bls.gov（WebSearchスニペット経由で確認、直接WebFetch不可）](https://www.bls.gov/schedule/news_release/ppi.htm)（取得：2026-12-15）</p><p>- [US Retail Sales 16 December 2026 - forexfundamentals.com](https://forexfundamentals.com/economic-calendar/us-retail-sales/2026-12-16)（取得：2026-12-15、WebSearchスニペット経由、Census Bureau発表予定を記載）</p><p>- [Japan Core Inflation Rate 17 December 2026（日本時間12/18発表） - forexfundamentals.com](https://forexfundamentals.com/economic-calendar/jp-core-cpi/2026-12-17)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [Gold ETF Flows: November 2026 - World Gold Council](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [Four-month gold ETF inflow streak ended in November with modest outflows - Money Metals](https://www.moneymetals.com/news/2026/12/08/four-month-gold-etf-inflow-streak-ended-in-november-with-modest-outflows-005432)（取得：2026-12-15、WebSearchスニペット経由、12/8付）</p><p>- [COT data is flashing bullish signals across precious metals - Kitco](https://www.kitco.com/opinion/2026-11-23/cot-data-flashing-bullish-signals-across-precious-metals-patience-may-still-be)（取得：2026-12-15、WebSearchスニペット経由、11/23付）</p><p>- [Global Commodities COT Update（12/7時点） - Saxo Bank](https://www.home.saxo/en-gb/content/articles/commodities/cot-commodity-buying-resumes-metals-positioning-remains-defensive-and-dollar-appetite-fades-07122026)（取得：2026-12-15、WebSearchスニペット経由、12/7付）</p><p>- [US Copper Imports Plunge as Trade Flows Shift Toward China - Bloomberg Government](https://news.bgov.com/tariff-news/us-copper-imports-plunge-as-tariff-driven-trade-loses-steam)（取得：2026-12-15、WebSearchスニペット経由）</p><p>- [S&amp;P Global Natural Gas: Mid-December cold promises support for Northeast, Midwest gas prices](https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120926-mid-december-cold-promises-support-for-northeast-midwest-gas-prices)（取得：2026-12-15、WebSearchスニペット経由、12/9付）</p><p>- [EIA Short-Term Energy Outlook（12月版STEO、Henry Hub予測） - EIA（WebSearchスニペット経由で確認、直接WebFetch不可）](https://www.eia.gov/outlooks/steo/report/natgas.php)（取得：2026-12-15）</p><p>- [2026-12-14 統合マーケットレポート（前稿、本稿作成にあたり参照）](file:///home/user/kinyu-market-research/daily/2026-12-14.md)（社内資料、2026-12-15参照）</p><p>- [2026-12-14 コモディティストラテジーノート（前稿、本稿作成にあたり参照）](file:///home/user/kinyu-market-research/daily/agents/2026-12-14-commodities.md)（社内資料、2026-12-15参照）</p><p>※本セッションでは、CFTC（cftc.gov）・EIA（eia.gov / ir.eia.gov）・BLS（bls.gov）・統計局（stat.go.jp）を含む一次情報ドメインへの直接WebFetchが試行の都度`getaddrinfo ENOTFOUND`で失敗したため、原則WebSearchスニペット経由の二次情報での確認に留まる。また12/12〜15（週末〜本稿対象営業日）の確定値はWebSearchの索引にほぼ反映されておらず、本稿の該当箇所は「未確認」「推定」である。</p></div></details></section>
+</article>
+</div>
+<footer class="foot">
+金融市場リサーチ — 自動生成レポート
+<div class="legal"><p>本サイトの情報は情報提供のみを目的としており、特定の金融商品の売買を勧誘するものではありません。内容は執筆時点の情報に基づく分析・見解であり、正確性・完全性を保証するものではなく、将来の市場動向を保証するものでもありません。記載内容にはAIによる自動生成部分を含みます。実際の投資判断は、利用者ご自身の責任において行ってください。本サイトの情報の利用により生じたいかなる損害についても、作成者は責任を負いません。本サイトは限定した関係者内での共有を目的としており、URL・合言葉の第三者への転送はご遠慮ください。</p></div>
+</footer>
+<script src="../assets/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d82a3b033cff49d793a11433e0fb0c46"}'></script>
+</body>
+</html>
