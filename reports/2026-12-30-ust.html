@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-12-30 米国債ストラテジーノート</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#A8672E">
+</head>
+<body>
+<script>
+(function(){
+  try {
+    if (localStorage.getItem('mr_authed') !== '1') {
+      location.replace('../index.html');
+    }
+  } catch (e) {
+    location.replace('../index.html');
+  }
+})();
+</script>
+<header class="masthead">
+  <div class="eyebrow"><a href="../index.html">&larr; 一覧に戻る</a><a href="2026-12-30.html">統合レポートを見る</a><span>2026-12-30</span></div>
+  <h1 class="title">2026-12-30 米国債ストラテジーノート</h1>
+  <div class="range"></div>
+</header>
+<div class="agentrow"><div class="label">個別ノート（各担当AI）</div><div class="track">
+    <a href="2026-12-30-fx.html">為替</a>
+    <a href="2026-12-30-commodities.html">コモディティ</a>
+    <a href="2026-12-30-jgb.html">円債</a>
+    <span class="current">米国債</span>
+    <a href="2026-12-30-intl-bonds.html">外債</a>
+    <a href="2026-12-30-jp-equity.html">日本株式</a>
+    <a href="2026-12-30-us-equity.html">米国株式</a>
+    <a href="2026-12-30-politics.html">政治・地政学</a>
+    <a href="2026-12-30-economist.html">マクロ経済</a>
+    </div></div>
+<nav class="jump" aria-label="セクション">
+  <div class="track">
+    <a href="#sec-1">データ取得状況（冒頭まとめ）</a>
+    <a href="#sec-2">サマリー</a>
+    <a href="#sec-3">値動きの時系列解説</a>
+    <a href="#sec-4">イールドカーブ</a>
+    <a href="#sec-5">FRB動向・入札結果</a>
+    <a href="#sec-6">フロー・需給・ポジション動向</a>
+    <a href="#sec-7">推奨トレード</a>
+    <a href="#calendar">翌営業日以降の注目イベント・材料</a>
+  </div>
+</nav>
+<div class="wrap">
+<article>
+<section id="sec-1">
+<h2>データ取得状況（冒頭まとめ）</h2>
+<p>年末最終週・薄商いという特殊要因に加え、WebSearch経由の二次情報では対象営業日12/30（水）当日のNY引け値が本稿作成時点でインデックスされておらず未確認。直近で確定的に把握できる水準は、前週クリスマス休暇前の<strong>12/24（木）NY引け</strong>（2年4.86%、10年5.02%、30年5.44%）と、12/22〜12/29にかけて複数ソースが繰り返し言及する「10年5.02%で高止まり」という定性情報、および12/28実施の2年・5年債入札結果（確定）。12/29実施の7年債入札結果は、検索結果自体が「確証ではなく推定（likely rather than confirmed）」と注記する不確実な二次情報しか得られず、本稿では参考値に留め太字で未確認と明記した。本日14:00ET（GMT18:45-19:30、日本時間12/31未明）に12月FOMC議事要旨の公開が予定されているが、公表後の内容・市場反応は本稿作成時点で確認できていない（翌営業日ノートでの反映を要する）。SOFRスワップスプレッドの日次最新値、CFTC建玉の直近週（12/22時点）データも確認できず、12/16時点の数値を参考として記載する。一次情報源ドメイン（federalreserve.gov、treasurydirect.gov、fiscaldata.treasury.gov、cftc.gov、home.treasury.gov）はいずれもWebFetchでDNS解決エラーとなり直接確認できなかったため、本稿はWebSearch経由の二次情報に依拠する。</p>
+</section>
+<section id="sec-2">
+<h2>サマリー</h2>
+<ul>
+<li>FRBは12/9のFOMCでFF金利誘導目標を25bp引き上げ4.00-4.25%とした（ウォーシュ議長下で年内2回目の利上げ、全会一致）。SEP中央値は2027年末4.6%とホーキッシュな内容で、1/27（正確には2027/1/26-27）FOMCでの追加利上げ確率は12/23時点の報道ベースで約83～85%。</li>
+<li>イールドカーブは直近確定値（12/24NY引け）で2年4.86%、10年5.02%、30年5.44%。10年は12/22～12/29にかけて複数の報道が「5.02%で高止まり」と繰り返し言及しており、年末にかけてほぼ横ばい圏で推移しているとみられる。2s10s+16bp、2s30s+58bp前後と、歴史的にはなおタイトな形状が継続。</li>
+<li>12/28（月）実施の2年債（$69bn）・5年債（$70bn）入札は、いずれも最高落札利回りが前月対比で大きく切り上がり（2年4.864%＝2024年5月以来の高水準、5年4.888%）、応札倍率は2年2.47倍（前月2.65倍）・5年2.26倍（前月2.37倍、9月以来の低水準）と、ともに前回・直近平均を下回る軟調な結果。年末の薄商い・大型供給が重なり、需給はやや緩んだ形。</li>
+<li>12/29（火）実施の7年債入札（$44bn）の結果は確証を得られず未確認。</li>
+<li>本日12/30（水）14:00ETに12月FOMC議事要旨が公開予定（最重要イベント）。ウォーシュ議長のドット非提出の経緯、2027年追加利上げを巡る委員間の温度差の確認が焦点だが、内容・市場反応は本稿作成時点で未確認。</li>
+<li>推奨トレードは2s30sスティープナーを戦略的な中心に据えつつ、前週の2年・5年入札軟化とFOMC議事要旨を受けた前後の戦術的なボラティリティに備えるポジションを補完的に提示。</li>
+</ul>
+</section>
+<section id="sec-3">
+<h2>値動きの時系列解説</h2>
+<ul>
+<li><strong>12/9（FOMC）</strong>：FRBはFF金利を25bp引き上げ4.00-4.25%とし、年内2回目の利上げを決定（全会一致）。SEP中央値は2027年末4.6%とホーキッシュな分布（報道ベース）。ウォーシュ議長は自身のドットを提出せず。カーブはフラット化、株式は売られた。</li>
+<li><strong>12/22（火）</strong>：20年債リオープン入札（$13bn）が最高落札利回り5.440%（前回11月5.459%から低下）、応札倍率2.80倍（直近平均2.63倍）、indirect bidder比率61.6%と総じて強い結果。NY引けは2年4.85%、10年5.02%、30年5.41%。</li>
+<li><strong>12/23（水）</strong>：5年TIPSリオープン入札（$24bn）が実質最高落札利回り2.712%（2008年以来の高水準）、indirect bidder比率72.3%、応札倍率2.62倍。同日朝発表の11月分コアPCE（+3.4%、予想+3.3%）加速を受け、1月FOMCでの利上げ確率が市場で83～85%まで上昇。</li>
+<li><strong>12/24（木、短縮取引）</strong>：クリスマス休暇前の薄商いの中、NY引けは2年4.86%、10年5.02%、30年5.44%、3カ月4.447%、6カ月4.669%。12/22比で2年+1bp、30年+3bp、10年変わらずと長期ゾーンがやや弱含み。14:00ETで取引終了。</li>
+<li><strong>12/28（月）</strong>：2年債（$69bn）・5年債（$70bn）入札が実施（確定）。2年は最高落札利回り4.864%（2024年5月以来の高水準、11月4.700%から大幅上昇）、応札倍率2.47倍（11月2.65倍から低下、3月以来の低水準）、indirect bidder比率56.0%・direct bidder比率34.14%・dealer比率9.86%。5年は最高落札利回り4.888%（11月4.719%から169bp…ではなく約17bp上昇）、応札倍率2.26倍（11月2.37倍から低下、9月以来の低水準）、indirect bidder比率61.38%・direct bidder比率28.79%・dealer比率9.83%。両入札とも応札倍率は直近平均を下回り、需給はやや緩んだ形で消化された。</li>
+<li><strong>12/29（火）</strong>：7年債入札（$44bn、クーポン入札最終日、12/31決済）が実施された模様だが、結果の数値（最高落札利回り・応札倍率・indirect bidder比率）は検索時点で確証を得られず<strong>未確認</strong>（参考情報として応札倍率2.51倍程度・indirect比率58.35%程度・dealer比率11.64%程度との記述が一部に見られるが、当該7年債入札に対応するか確証なし）。同日は東京時間からロンドン時間にかけて目立った材料に乏しく、FOMC議事要旨公開を翌日に控えたポジション調整的な商状だったとみられる。</li>
+<li><strong>12/30（水、本日・対象営業日）</strong>：東京時間は年末最終取引日に向けた薄商いが継続。本日の最大イベントは14:00ET（GMT18:45-19:30、日本時間12/31 4時前後）の12月FOMC議事要旨公開。内容・市場反応は本稿作成時点で未確認であり、翌営業日ノートでの反映を要する。国内では12/31（木）にシカゴPMI・新規失業保険申請件数の発表が見込まれる一方、12/30当日の米経済指標は目立ったものが確認できず（未確認）。</li>
+</ul>
+</section>
+<section id="sec-4">
+<h2>イールドカーブ</h2>
+<p>（直近確定値：12/24NY引け。12/28・12/29・12/30の確定引け値は未確認のため、入札結果等が示す気配水準を参考として併記）</p>
+<ul>
+<li><strong>2年</strong> 4.86%（12/24引け）— 12/28の2年債入札は最高落札利回り4.864%（2024年5月以来の高水準）で落札され、応札倍率2.47倍と軟調。1/27 FOMCでの追加利上げ確率83～85%織り込みと、入札需給の緩みの双方を反映し高止まり。12/29・12/30の確定引け値は未確認。</li>
+<li><strong>5年</strong> 4.888%程度（12/28入札の最高落札利回り、参考値）— 11月の4.719%から約17bp上昇。応札倍率2.26倍（9月以来の低水準）と需給はやや緩んだ形。12/24以前の確定値・12/29以降の確定値はいずれも未確認。</li>
+<li><strong>10年</strong> 5.02%（12/22〜12/29にかけて複数報道が繰り返し言及する高止まり水準。12/24NY引けも同水準）— 2002年以来の高水準圏からはやや低下した水準で高止まりが継続。12/30の確定値は未確認。</li>
+<li><strong>30年</strong> 5.44%（12/24引け）— タームプレミアム・財政赤字懸念（2026年度財政赤字は推定約2.1兆ドル、ING試算・報道ベース）を反映し、年初来高値圏で推移。12/28以降の確定値は未確認。</li>
+</ul>
+<p>カーブ形状：2s10sは+16bp前後、2s30sは+58bp前後と、歴史的にはなおタイトな形状が続く。直近1カ月はFOMCの連続利上げとホーキッシュなSEPを受けたベア・フラットニングが基調だったが、12/28の2年・5年入札がいずれも軟調（応札倍率低下、利回り切り上がり）だったことで、短中期ゾーンにやや需給面の重石が生じている可能性がある。他方、長期ゾーンは12/22の20年債入札が堅調だったこともあり、相対的な底堅さを維持。この結果、2s30sは12/22（+56bp）対比でわずかに拡大方向にあり、ベア・スティープ化（短中期ゾーンの需給緩みが先行する形）の兆しも観測される（二次情報ベース、方向感は流動的）。長期ゾーンの高止まりは、①財政赤字拡大・国債発行増加懸念、②ウォーシュ体制下でのFRBバランスシート（QT）運営方針を巡る不透明感、③タームプレミアムの再上昇、が背景とみられる。本日公開予定のFOMC議事要旨の内容次第で、短中期ゾーンの織り込み進捗（2027年累計利上げ幅の見直し）が再評価され、カーブ形状が大きく動く可能性がある点に留意。</p>
+<p>SOFRスワップカーブ・スワップスプレッド：本日時点の日次SOFRスワップレート・10年スワップスプレッドの最新値は検索では確認できず（未確認）。参考情報として、ING（2025年12月時点の分析）では10年UST対SOFRスワップスプレッドはミドル40bp台で推移していたとされ、財政赤字拡大・国債発行増加を背景に中期的なスプレッド再拡大（縮小方向＝USTの相対的割安化）をINGは予想していた。この分析は現時点から1年以上前のもので鮮度が不足しており、12月FOMC後・年末入札シーズン・年末越え（year-end turn）のレポ需給逼迫を経た最新のスプレッド水準としては参考程度に留まる点に留意。</p>
+</section>
+<section id="sec-5">
+<h2>FRB動向・入札結果</h2>
+<p><strong>FRB動向</strong>：12/9のFOMCでFF金利誘導目標を25bp引き上げ4.00-4.25%とすることを全会一致で決定（年内2回目の利上げ）。SEP政策金利中央値は2026年末4.1%、2027年末4.6%、2028年末4.1%、2029年末3.6%、長期中央値3.4%（報道ベース）。ドット分布は18名中9名が2027年に+50bp、8名が+75bpの追加利上げを見込むなどタカ派に大きく偏った内容。ウォーシュ議長は自身のドットを提出せず、2027年にFedコミュニケーション方式の見直し（ドットプロット公表のあり方を含む）を行う意向を示している（Bloomberg Government報道ベース）。12/23発表の11月分コアPCE（+3.4%前年比）を受け、1/27（正確には2027/1/26-27）FOMCでの追加利上げ確率は市場で約83～85%まで上昇（12/23時点、報道ベース）。<strong>本日12/30（水）14:00ET（GMT18:45-19:30、日本時間12/31未明）にFOMC議事要旨（12/8-9会合分）が公開予定</strong>（Newsquawkの週間経済カレンダーより確認）。ウォーシュ議長のドット非提出の経緯や2027年追加利上げを巡る委員間の温度差の確認が焦点となるが、<strong>公表後の内容・市場の反応は本稿作成時点で未確認</strong>であり、翌営業日ノートでの反映を要する。</p>
+<p><strong>入札結果</strong>：</p>
+<ul>
+<li><strong>12/28（月）実施：2年債（$69bn）</strong> ― <strong>最高落札利回り4.864%</strong>（2024年5月以来の高水準、11月4.700%から上昇）、<strong>応札倍率2.47倍</strong>（11月2.65倍から低下、2026年3月以来の低水準）、<strong>indirect bidder比率56.0%</strong>、direct bidder比率34.14%、dealer（primary dealer）比率9.86%。複数の報道（stockanalysis、cryptobriefing、finanzen.at/RTTNews）が「需要軟化（soft demand）」「平均以下の需要（below average demand）」と評価。評価：<strong>軟調</strong>。年末の薄商い環境下での大型供給消化という特殊要因を割り引いても、応札倍率の低下幅はやや大きく、短期ゾーンの需給がやや緩んだことを示唆。</li>
+<li><strong>12/28（月）実施：5年債（$70bn）</strong> ― <strong>最高落札利回り4.888%</strong>（11月4.719%から上昇）、<strong>応札倍率2.26倍</strong>（11月2.37倍から低下、2026年9月以来の低水準）、<strong>indirect bidder比率61.38%</strong>、direct bidder比率28.79%、dealer比率9.83%。cryptobriefingは「平均的な評価（average grade）」とする一方、zerohedgeは「14カ月連続のテール（lackluster, tails for the 14th consecutive month）」と報じており、評価は報道間でやや分かれるが、応札倍率の絶対水準からは<strong>やや軟調</strong>と評価するのが妥当。</li>
+<li><strong>12/29（火）実施：7年債（$44bn、クーポン入札最終日、12/31決済）</strong> ― <strong>結果は本稿作成時点で確証を得られず未確認</strong>。一部検索結果に応札倍率2.51倍程度・indirect bidder比率58.35%程度（直近平均61.3%をやや下回る水準）・dealer比率11.64%程度との言及があるが、検索エンジン自身が「確証ではなく推定」と注記しており、当該入札に対応するか確証がないため参考情報扱いとする。直近（11/25）の7年債入札は最高落札利回り4.708%、WI 4.698%、応札倍率2.43倍、テール1.0bpであった（報道ベース）。</li>
+<li>参考：12/22（月）20年債リオープン（$13bn）：最高落札利回り5.440%（前回11月5.459%から低下）、応札倍率2.80倍（直近平均2.63倍）、indirect bidder比率61.6%（直近平均比-2.4ポイント）― 高水準利回りにもかかわらず需要は底堅く、強めの結果。</li>
+<li>参考：12/23（火）5年物価連動債リオープン（$24bn）：実質最高落札利回り2.712%（2008年以来の高水準）、indirect bidder比率72.3%、応札倍率2.62倍 ― タイトな結果で需要は良好。</li>
+<li><strong>評価と次回入札・需給への含意</strong>：12/28の2年・5年入札が揃って軟調だったことは、年末の薄商い・大型供給という一過性要因を考慮しても、短中期ゾーンの需給がやや緩み始めたサインとして注視が必要。一方、12/22の20年債・12/23の5年TIPSが堅調だったことから、長期・物価連動ゾーンの実需・海外勢の底堅さは維持されている様子がうかがえる。次回1月入札（10年債リオープン：発表1/7、入札1/12、決済1/15、30年債リオープン：発表1/7、入札1/13、決済1/15、10年TIPS・20年債：1/14）に向けて、年明け後の短中期ゾーン需給の回復有無が焦点となる。</li>
+</ul>
+</section>
+<section id="sec-6">
+<h2>フロー・需給・ポジション動向</h2>
+<ul>
+<li>CFTC建玉：10年国債先物のレバレッジドファンドのネットショートは12/16時点で約254万枚（前週比約4.4万枚縮小）との二次情報（MeltValue／BusinessQuant経由）。ただし同じ12/16時点のデータとして別の二次情報（CryptoBriefing）は88万枚程度という大きく異なる数値を示しており、集計方法・対象契約の違い（あるいは誤報）による齟齬が疑われるため、絶対水準は未確認として扱う。30年国債先物のレバレッジドファンドのネットショートは12/16時点で140,211枚（前週比4,150枚縮小）との二次情報（MeltValue経由）。5年国債先物については年末に向けてヘッジファンドの弱気ポジション（ネットショート）が縮小傾向にあるとの一般的な季節性言及があるが、2026年12月時点の具体的数値は検索では確認できず未確認。12/22時点（直近）の週次データは検索時点で確認できず未確認。</li>
+<li>海外中銀保有動向（TICデータ等）は検索では最新値を確認できず、未確認。</li>
+<li>12/28の2年・5年入札でindirect bidder比率がそれぞれ56.0%・61.38%と、直近平均をやや下回る水準に留まったことは、海外勢・実需の押し目買い意欲がピーク時よりやや後退している可能性を示唆。他方、12/22の20年債・12/23の5年TIPSではindirect比率が61.6%・72.3%と高水準を維持しており、ゾーン・銘柄によって需給の濃淡が出ている。</li>
+<li>年末特有のレポ需給逼迫（year-end turn）がSOFR翌日物レート・スワップスプレッドに一時的な歪みをもたらしやすい時期であり、年明け後の正常化を注視する必要がある。</li>
+</ul>
+</section>
+<section id="sec-7">
+<h2>推奨トレード</h2>
+<h3>トレード1：2年-30年（2s30s）スティープナー</h3>
+<ul>
+<li>根拠：FRBは12/9に追加利上げを行い、1月FOMCでの追加利上げも市場で8割超織り込まれる一方、2027年の利上げ織り込みは中心シナリオでほぼ尽くされつつあり、前倒しでの短期ゾーンの一段の利回り上昇余地は相対的に限定的。他方、長期ゾーンは財政赤字拡大（FY2026赤字推定約2.1兆ドル）・大型入札供給の継続・タームプレミアム再上昇という構造的な重石を抱えており、2s30s（現状+58bp程度）は歴史的になおタイトな水準。12/28の2年・5年入札軟化は短中期ゾーンの需給緩みを示す一方、12/22の20年債入札は堅調であり、長期ゾーンの相対的な底堅さとも整合的。SOFRスワップスプレッドの再拡大観測（ING、過去分析ベース）とも方向性は整合的。</li>
+<li>エントリー目安：2s30sスプレッド+55～60bp近辺（UST先物では2年債先物買い／ウルトラ国債先物売り、もしくはSOFRスワップで2年受け・30年払いでも代替可）</li>
+<li>利確目安：2s30s+75～80bp</li>
+<li>損切り目安：2s30s+42bp割れ（ベア・フラットニング再燃、短期ゾーンの急速な利回り上昇シナリオ）</li>
+<li>ホライズン：4～8週間程度（2027/1/26-27 FOMCまでを一つの節目として見直し）</li>
+<li>リスク：①1月CPI・雇用統計が大幅に上振れし2027年の累計利上げ織り込みが再加速した場合、短期ゾーンが急速に売られフラットニングするリスク。②関税収入増等により財政赤字見通しが想定より改善した場合、長期ゾーンが買われタームプレミアムが縮小するリスク。③年末年始の薄商いによる一時的なテクニカルな値動きでストップに抵触するリスク。④本日12/30公表のFOMC議事要旨が市場予想と異なるトーン（ハト派寄り等）の場合、カーブ形状が想定と逆方向に動くリスク。</li>
+</ul>
+<h3>トレード2（補完）：5年債 入札後の戦術的押し目買い（FOMC議事要旨イベントドリブン）</h3>
+<ul>
+<li>根拠：12/28の5年債入札は最高落札利回り4.888%・応札倍率2.26倍（9月以来の低水準）と軟調な結果となり、短期的な需給の歪みによる過度な利回り上昇の可能性がある。年末の薄商い・大型連続供給という一過性要因が主因であれば、年明け後の流動性回復とともに戻りが期待できる。本日公表予定のFOMC議事要旨が、ウォーシュ議長のドット非提出の背景やハト派委員の存在を示すなど市場予想よりハト派的な内容であれば、5年ゾーンを中心に戻りが加速しやすい。</li>
+<li>エントリー目安：FOMC議事要旨公表後の反応を確認したうえで、5年利回り4.88～4.92%近辺（入札WI対比で明確な売られ過ぎが確認できる水準）での押し目買い</li>
+<li>利確目安：5年利回り4.70～4.75%近辺（入札前のWI水準4.72%程度への回帰）</li>
+<li>損切り目安：5年利回り5.00%超（需給悪化・ハト派後退が構造的と判明した場合）</li>
+<li>ホライズン：数日～2週間程度（短期の入札消化・イベントドリブントレード）</li>
+<li>リスク：FOMC議事要旨がタカ派的な内容（追加利上げ継続姿勢の強調等）だった場合、押し目買いのタイミングが裏目に出るリスク。12/29の7年債入札結果が未確認であるため、本日までの短中期ゾーン需給の全体像は依然不透明である点に留意。年末年始の流動性低下によりスリッページが生じやすい。</li>
+</ul>
+</section>
+<section id="calendar">
+<h2>翌営業日以降の注目イベント・材料</h2>
+<ul>
+<li><strong>12/30（水）14:00ET（GMT18:45-19:30、日本時間12/31 4時前後）</strong> 12月FOMC議事要旨公開（12/8-9会合分）〔重要度：高〕— ウォーシュ議長のドット非提出の経緯、2027年追加利上げを巡る委員間の議論の温度差、2027年のFedコミュニケーション方式見直しに関する言及の有無に注目。本稿作成時点で内容未確認、翌営業日ノートでの反映を要する</li>
+<li><strong>12/31（木）</strong> 年末・四半期末（レポ需給逼迫＝year-end turnに伴うSOFR・スワップスプレッドの一時的な歪みに注意）〔重要度：中〕。シカゴPMI（12月分）・新規失業保険申請件数の発表が見込まれる（日程は報道ベースで未確認）。NY市場は14:00ETで短縮取引</li>
+<li><strong>2027/1/上旬</strong> 12月分ISM製造業・非製造業PMI〔重要度：中〕</li>
+<li><strong>2027/1/上旬（日程未確定、一次情報未確認）</strong> 12月分雇用統計〔重要度：高〕</li>
+<li><strong>2027/1/12</strong> 10年債リオープン入札（発表1/7、決済1/15）〔重要度：高〕</li>
+<li><strong>2027/1/13</strong> 30年債リオープン入札（発表1/7、決済1/15）〔重要度：高〕</li>
+<li><strong>2027/1/14</strong> 10年TIPS・20年債入札（決済1/15）〔重要度：中〕</li>
+<li><strong>2027/1/26-27</strong> FOMC（次回会合）〔重要度：高〕— 市場は足元で約83～85%の確率で25bp追加利上げを織り込み（12/23時点、報道ベース）。年末年始のデータおよび本日公表のFOMC議事要旨次第で見直しの可能性</li>
+</ul>
+</section>
+<section id="sources"><h2>情報源</h2><details class="src-details"><summary>すべて表示</summary><div class="src-body"><p>- [Meeting calendars, statements, and minutes (2021-2027) - Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)（WebSearch経由、取得日時2026-12-30。federalreserve.govへの直接WebFetchはDNS解決エラーのため未実施）</p><p>- [Weekly Economic Calendar 28th - 1st January 2027 - Newsquawk](https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027)（WebSearch、取得日時2026-12-30。FOMC議事要旨公開時刻（GMT18:45-19:30）の確認に使用）</p><p>- [Treasury sells 2-year notes at 4.864% yield, highest since May 2024, as demand slips - Stockanalysis](https://stockanalysis.com/news/two-year-treasury-auction-december-2026/)（WebSearch、取得日時2026-12-30）</p><p>- [US Treasury's $69 billion 2-year note auction draws soft demand - CryptoBriefing](https://cryptobriefing.com/us-treasury-69-billion-2-year-note-auction-soft/)（WebSearch、取得日時2026-12-30。indirect/direct/dealer比率を引用）</p><p>- [Two-/five-year note auctions attract below average demand - finanzen.at（RTTNews配信）](https://www.finanzen.at/nachrichten/zinsen/two-five-five-year-note-auctions-attract-below-average-demand-1036854710)（WebSearch、取得日時2026-12-30）</p><p>- [Treasury's $70 billion 5-year note auction draws average grade at 4.888% yield - CryptoBriefing](https://cryptobriefing.com/treasury-70-billion-5-year-note-auction/)（WebSearch、取得日時2026-12-30）</p><p>- [Lackluster 5Y auction tails 14th consecutive month - ZeroHedge](https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month)（WebSearch、取得日時2026-12-30）</p><p>- [Treasury Auctions $183 Billion of Notes This Week as the 10-Year Holds at 5.02% - Primerates](https://primerates.com/treasury-auctions-183-billion-notes-10-year-holds-5-02-percent/)（WebSearch、取得日時2026-12-30）</p><p>- [Why has the 10-year US yield held at 5.02 after an encouraging 20-year auction - Kalkine](https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction)（WebSearch、取得日時2026-12-30）</p><p>- [US Treasury's $13 billion 20-year bond reopening graded strong - CryptoBriefing](https://cryptobriefing.com/treasury-20-year-bond-auction-strong/)（WebSearch、取得日時2026-12-30）</p><p>- [US Treasury's $24 billion 5-year TIPS auction grades average, with 2.712% high yield - CryptoBriefing](https://cryptobriefing.com/treasury-5-year-tips-auction-2712-yield/)（WebSearch、取得日時2026-12-30）</p><p>- [5-year TIPS reopening gets real yield of 2.712%, highest in 18 years - TIPSwatch](https://tipswatch.com/2026/12/23/5-year-tips-reopening-gets-real-yield-of-2-712-highest-in-18-years/)（WebSearch、取得日時2026-12-30）</p><p>- [US treasury sells $44 billion of 7-year notes at a high yield of 4.708% - Investinglive（直近11/25実績）](https://investinglive.com/news/us-treasury-sells-44-billion-of-70-or-notes-at-a-high-yield-of-4-708/)（WebSearch、取得日時2026-12-30）</p><p>- [10-year Treasury note futures CFTC COT data - MeltValue](https://meltvalue.com/cot-report/10-year-treasury.md)（WebSearch経由、取得日時2026-12-30。12/16時点のレバレッジドファンド建玉を引用、他ソースとの数値齟齬あり）</p><p>- [Positioning (10Y Treasury leveraged funds) - BusinessQuant](https://businessquant.com/economic-data/cotust10ylev/)（WebSearch、取得日時2026-12-30）</p><p>- [30-Year Treasury CFTC COT data - MeltValue](https://meltvalue.com/cot-report/30-year-treasury.md)（WebSearch経由、取得日時2026-12-30）</p><p>- [Treasury tentative auction schedule Q1 2027 - home.treasury.gov](https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ12026.pdf)（WebSearch経由、取得日時2026-12-30。1月入札スケジュールの確認に使用。home.treasury.govへの直接WebFetchはDNS解決エラーのため未実施）</p><p>- [Rates Spark: Funds rate now below 10yr SOFR - ING Think](https://think.ing.com/articles/rates-spark-funds-rate-now-below-10yr-sofr/)（WebSearch、取得日時2026-12-30。2025年12月時点の分析であり鮮度に留意）</p><p>- 前営業日ノート：[2026-12-29 米国債ストラテジーノート](daily/agents/2026-12-29-ust.md)、[2026-12-28 米国債ストラテジーノート](daily/agents/2026-12-28-ust.md)（本稿との整合性確認のため参照）</p><p>注：12/29実施の7年債入札の確定結果、本日公表予定のFOMC議事要旨の内容、および12/28～12/30の確定NY引け値は本稿作成時点でいずれも未確認であり、翌営業日ノートでの追補を要する。</p></div></details></section>
+</article>
+</div>
+<footer class="foot">
+金融市場リサーチ — 自動生成レポート
+<div class="legal"><p>本サイトの情報は情報提供のみを目的としており、特定の金融商品の売買を勧誘するものではありません。内容は執筆時点の情報に基づく分析・見解であり、正確性・完全性を保証するものではなく、将来の市場動向を保証するものでもありません。記載内容にはAIによる自動生成部分を含みます。実際の投資判断は、利用者ご自身の責任において行ってください。本サイトの情報の利用により生じたいかなる損害についても、作成者は責任を負いません。本サイトは限定した関係者内での共有を目的としており、URL・合言葉の第三者への転送はご遠慮ください。</p></div>
+</footer>
+<script src="../assets/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d82a3b033cff49d793a11433e0fb0c46"}'></script>
+</body>
+</html>
